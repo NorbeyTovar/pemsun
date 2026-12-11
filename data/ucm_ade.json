@@ -1,0 +1,535 @@
+{
+  "university": {
+    "ror_id": "https://ror.org/02p0gd045",
+    "country_code": "ES",
+    "name": "Universidad Complutense de Madrid",
+    "short_name": "UCM",
+    "city": "Madrid",
+    "sector": "Pública",
+    "website_url": "https://www.ucm.es"
+  },
+  "program": {
+    "snies_code": "ES-UCM-ADE",
+    "name": "Grado en Administración y Dirección de Empresas",
+    "degree_title": "Graduado o Graduada en Administración y Dirección de Empresas",
+    "modality": "Presencial",
+    "campus": "Madrid",
+    "semesters": 4,
+    "total_credits": 240,
+    "curriculum_url": "https://www.ucm.es/estudios/grado-ade-plan"
+  },
+  "courses": [
+    {
+      "code": "802266",
+      "name": "CONTABILIDAD FINANCIERA I",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802260",
+      "name": "DERECHO DE LA EMPRESA",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802268",
+      "name": "ESTADÍSTICA EMPRESARIAL I",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802267",
+      "name": "FUNDAMENTOS DE ADMINISTRACIÓN FINANCIERA DE LA EMPRESA",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802262",
+      "name": "FUNDAMENTOS DE DIRECCIÓN DE EMPRESAS",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802263",
+      "name": "HISTORIA ECONÓMICA",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802261",
+      "name": "INTRODUCCIÓN A LA ECONOMÍA",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802264",
+      "name": "MATEMÁTICAS EMPRESARIALES I",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802269",
+      "name": "MATEMÁTICAS EMPRESARIALES II",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802265",
+      "name": "MICROECONOMÍA",
+      "semester": 1,
+      "credits": 6,
+      "component": "Básica",
+      "is_elective": false
+    },
+    {
+      "code": "802276",
+      "name": "CONTABILIDAD DE GESTIÓN",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802275",
+      "name": "CONTABILIDAD FINANCIERA II",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802273",
+      "name": "DERECHO MERCANTIL I",
+      "semester": 2,
+      "credits": 3,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802278",
+      "name": "ECONOMÍA ESPAÑOLA",
+      "semester": 2,
+      "credits": 3,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802271",
+      "name": "ENTORNO ECONÓMICO INTERNACIONAL",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802280",
+      "name": "ESTADÍSTICA EMPRESARIAL II",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802270",
+      "name": "MACROECONOMÍA",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802272",
+      "name": "MATEMÁTICAS FINANCIERAS",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802281",
+      "name": "ORGANIZACIÓN Y DISEÑO",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802277",
+      "name": "POLÍTICA ECONÓMICA",
+      "semester": 2,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802279",
+      "name": "SISTEMA FISCAL I",
+      "semester": 2,
+      "credits": 3,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802274",
+      "name": "SOCIOLOGÍA INDUSTRIAL Y DE LA EMPRESA",
+      "semester": 2,
+      "credits": 3,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802282",
+      "name": "ANÁLISIS Y CONSOLIDACIÓN CONTABLE",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802288",
+      "name": "DECISIONES DE FINANCIACIÓN",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802291",
+      "name": "DIRECCIÓN DE LA PRODUCCIÓN",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802286",
+      "name": "DIRECCIÓN DE RECURSOS HUMANOS",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802289",
+      "name": "ECONOMETRÍA",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802285",
+      "name": "FUNDAMENTOS DE MARKETING",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802290",
+      "name": "INVESTIGACIÓN COMERCIAL",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802284",
+      "name": "MÉTODOS DE DECISIÓN",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802287",
+      "name": "SISTEMA FISCAL II",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802283",
+      "name": "VALORACIÓN DE ACTIVOS Y ANÁLISIS DE INVERSIONES",
+      "semester": 3,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802301",
+      "name": "ANÁLISIS DE DATOS",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "805455",
+      "name": "ANÁLISIS EMPRESARIAL CON BIG DATA",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802312",
+      "name": "ANÁLISIS Y GESTIÓN DE RIESGOS",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802292",
+      "name": "ANÁLISIS Y PLANIFICACIÓN FINANCIERA",
+      "semester": 4,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802307",
+      "name": "APLICACIONES INFORMÁTICAS PARA LA INFORMACIÓN CONTABLE",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802295",
+      "name": "AUDITORÍA DE ESTADOS FINANCIEROS",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802293",
+      "name": "COMPORTAMIENTO DEL CONSUMIDOR",
+      "semester": 4,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802302",
+      "name": "COMUNICACIÓN INTEGRADA DE MARKETING",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802296",
+      "name": "CONSOLIDACIÓN DE ESTADOS FINANCIEROS",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802306",
+      "name": "CONTABILIDAD DE SOCIEDADES",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "805748",
+      "name": "CONTRATACIÓN LABORAL",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802313",
+      "name": "CONTRATOS MERCANTILES",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802318",
+      "name": "CREACIÓN DE EMPRESAS",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802319",
+      "name": "DIRECCIÓN DE LA CALIDAD",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802305",
+      "name": "DIRECCIÓN DE LA INNOVACIÓN Y LA TECNOLOGÍA",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802294",
+      "name": "DIRECCIÓN ESTRATÉGICA",
+      "semester": 4,
+      "credits": 6,
+      "component": "Obligatoria",
+      "is_elective": false
+    },
+    {
+      "code": "802304",
+      "name": "DIRECCIÓN INTERNACIONAL DE LA EMPRESA",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802303",
+      "name": "DISTRIBUCIÓN COMERCIAL",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802299",
+      "name": "ECONOMÍA FINANCIERA DEL TRABAJO AUTÓNOMO Y DE LAS EMPRESAS DE PARTICIPACIÓN",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802297",
+      "name": "ECONOMÍA INDUSTRIAL APLICADA",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802310",
+      "name": "ECONOMÍA Y GESTIÓN BANCARIA",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802315",
+      "name": "GÉNERO Y DIVERSIDAD EN LAS ORGANIZACIONES",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802309",
+      "name": "GOBIERNO, RESPONSABILIDAD SOCIAL Y SOSTENIBILIDAD DE LA EMPRESA",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "805456",
+      "name": "INGLÉS EMPRESARIAL",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802317",
+      "name": "MARKETING INTERNACIONAL",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802300",
+      "name": "MERCADOS FINANCIEROS NACIONALES E INTERNACIONALES",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802311",
+      "name": "OPERACIONES DE BANCA Y BOLSA",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802316",
+      "name": "PLAN DE MARKETING",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802298",
+      "name": "PLANIFICACIÓN FISCAL",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802320",
+      "name": "PRÁCTICAS EXTERNAS (ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS)",
+      "semester": 4,
+      "credits": 12,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802314",
+      "name": "SOCIOLOGÍA DE LAS ORGANIZACIONES",
+      "semester": 4,
+      "credits": 4,
+      "component": "Optativa",
+      "is_elective": true
+    },
+    {
+      "code": "802321",
+      "name": "TRABAJO FIN DE GRADO (ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS)",
+      "semester": 4,
+      "credits": 6,
+      "component": "Trabajo fin de Grado",
+      "is_elective": false
+    }
+  ]
+}

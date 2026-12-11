@@ -1,0 +1,82 @@
+{
+  "university": {
+    "snies_code": "1101",
+    "name": "Universidad Nacional de Colombia",
+    "short_name": "UNAL",
+    "city": "Bogotá D.C.",
+    "sector": "Pública",
+    "website_url": "https://unal.edu.co"
+  },
+  "program": {
+    "snies_code": "20",
+    "name": "Ingeniería de Sistemas y Computación",
+    "degree_title": "Ingeniero(a) de Sistemas y Computación",
+    "modality": "Presencial",
+    "campus": "Bogotá D.C.",
+    "semesters": 10,
+    "total_credits": 165,
+    "curriculum_url": "https://ingenieria.bogota.unal.edu.co/es/formacion/pregrado/ingenieria-de-sistemas-y-computacion.html"
+  },
+  "courses": [
+    { "code": "1000004", "name": "Cálculo Diferencial", "semester": 1, "credits": 4, "component": "Fundamentación" },
+    { "code": "2015734", "name": "Programación de Computadores", "semester": 1, "credits": 3, "component": "Disciplinar" },
+    { "code": "2016377", "name": "Introducción a la Ingeniería de Sistemas y Computación", "semester": 1, "credits": 3, "component": "Fundamentación" },
+    { "code": "1000003", "name": "Álgebra Lineal", "semester": 1, "credits": 4, "component": "Fundamentación" },
+    { "code": "LE-01", "name": "Libre Elección I", "semester": 1, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "1000005", "name": "Cálculo Integral", "semester": 2, "credits": 4, "component": "Fundamentación", "prerequisites": ["1000004"] },
+    { "code": "1000019", "name": "Fundamentos de Mecánica", "semester": 2, "credits": 4, "component": "Fundamentación", "prerequisites": ["1000004"] },
+    { "code": "2016375", "name": "Programación Orientada a Objetos", "semester": 2, "credits": 3, "component": "Disciplinar", "prerequisites": ["2015734"] },
+    { "code": "2025963", "name": "Matemáticas Discretas I", "semester": 2, "credits": 4, "component": "Fundamentación", "prerequisites": ["1000003"] },
+    { "code": "LE-02", "name": "Libre Elección II", "semester": 2, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "1000006", "name": "Cálculo en Varias Variables", "semester": 3, "credits": 4, "component": "Fundamentación", "prerequisites": ["1000005", "1000003"] },
+    { "code": "1000017", "name": "Fundamentos de Electricidad y Magnetismo", "semester": 3, "credits": 4, "component": "Fundamentación", "prerequisites": ["1000019", "1000005"] },
+    { "code": "2016699", "name": "Estructuras de Datos", "semester": 3, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016375"] },
+    { "code": "2025964", "name": "Matemáticas Discretas II", "semester": 3, "credits": 4, "component": "Fundamentación", "prerequisites": ["2025963"] },
+    { "code": "2016697", "name": "Elementos de Computadores", "semester": 3, "credits": 3, "component": "Fundamentación", "prerequisites": ["2025963"] },
+
+    { "code": "1000013", "name": "Probabilidad y Estadística Fundamental", "semester": 4, "credits": 4, "component": "Fundamentación", "prerequisites": ["1000005"] },
+    { "code": "2016698", "name": "Arquitectura de Computadores", "semester": 4, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016697"] },
+    { "code": "2016701", "name": "Bases de Datos", "semester": 4, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016699"] },
+    { "code": "2016702", "name": "Algoritmos", "semester": 4, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016699", "2025964"] },
+    { "code": "2016703", "name": "Pensamiento Sistémico", "semester": 4, "credits": 3, "component": "Fundamentación", "prerequisites": ["2016377"] },
+    { "code": "LE-03", "name": "Libre Elección III", "semester": 4, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "2016700", "name": "Sistemas Operativos", "semester": 5, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016698", "2016699"] },
+    { "code": "2016707", "name": "Lenguajes de Programación", "semester": 5, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016702"] },
+    { "code": "2016716", "name": "Introducción a la Teoría de la Computación", "semester": 5, "credits": 3, "component": "Disciplinar", "prerequisites": ["2025964", "2016702"] },
+    { "code": "2016704", "name": "Ingeniería de Software I", "semester": 5, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016701"] },
+    { "code": "2015703", "name": "Ingeniería Económica", "semester": 5, "credits": 3, "component": "Fundamentación", "prerequisites": ["1000004"] },
+    { "code": "LE-04", "name": "Libre Elección IV", "semester": 5, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "2025968", "name": "Redes de Computadores", "semester": 6, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016700"] },
+    { "code": "2016705", "name": "Ingeniería de Software II", "semester": 6, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016704"] },
+    { "code": "2025960", "name": "Introducción a los Sistemas Inteligentes", "semester": 6, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016702", "1000013"] },
+    { "code": "2016722", "name": "Modelos y Simulación", "semester": 6, "credits": 3, "component": "Disciplinar", "prerequisites": ["1000013", "2016703"] },
+    { "code": "2016708", "name": "Métodos Numéricos", "semester": 6, "credits": 3, "component": "Fundamentación", "prerequisites": ["1000006", "2015734"] },
+    { "code": "LE-05", "name": "Libre Elección V", "semester": 6, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "2025969", "name": "Computación Paralela y Distribuida", "semester": 7, "credits": 3, "component": "Disciplinar", "prerequisites": ["2025968", "2016700"] },
+    { "code": "2025970", "name": "Arquitectura de Software", "semester": 7, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016705"] },
+    { "code": "2025971", "name": "Modelos Estocásticos y Simulación en Computación", "semester": 7, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016722"] },
+    { "code": "2025972", "name": "Computación Visual", "semester": 7, "credits": 3, "component": "Disciplinar", "prerequisites": ["1000003", "2016699"] },
+    { "code": "LE-06", "name": "Libre Elección VI", "semester": 7, "credits": 3, "component": "Libre Elección", "is_elective": true },
+    { "code": "LE-07", "name": "Libre Elección VII", "semester": 7, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "2025973", "name": "Criptografía y Seguridad de la Información", "semester": 8, "credits": 3, "component": "Disciplinar", "prerequisites": ["2025968", "2025964"] },
+    { "code": "2025974", "name": "Taller de Proyectos Interdisciplinarios", "semester": 8, "credits": 3, "component": "Disciplinar", "prerequisites": ["2025970"] },
+    { "code": "2025975", "name": "Optimización", "semester": 8, "credits": 3, "component": "Disciplinar", "prerequisites": ["1000006", "1000003"] },
+    { "code": "2025976", "name": "Aprendizaje de Máquina", "semester": 8, "credits": 3, "component": "Disciplinar", "prerequisites": ["2025960"] },
+    { "code": "LE-08", "name": "Libre Elección VIII", "semester": 8, "credits": 3, "component": "Libre Elección", "is_elective": true },
+    { "code": "LE-09", "name": "Libre Elección IX", "semester": 8, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "2025977", "name": "Gerencia y Gestión de Proyectos", "semester": 9, "credits": 3, "component": "Disciplinar", "prerequisites": ["2025974", "2015703"] },
+    { "code": "2025979", "name": "Sistemas de Información", "semester": 9, "credits": 3, "component": "Disciplinar", "prerequisites": ["2016701", "2016705"] },
+    { "code": "2025980", "name": "Seminario de Investigación", "semester": 9, "credits": 3, "component": "Disciplinar", "prerequisites": ["2025974"] },
+    { "code": "LE-10", "name": "Libre Elección X", "semester": 9, "credits": 3, "component": "Libre Elección", "is_elective": true },
+
+    { "code": "2025981", "name": "Trabajo de Grado", "semester": 10, "credits": 6, "component": "Disciplinar", "prerequisites": ["2025980"] },
+    { "code": "LE-11", "name": "Libre Elección XI", "semester": 10, "credits": 3, "component": "Libre Elección", "is_elective": true }
+  ]
+}
