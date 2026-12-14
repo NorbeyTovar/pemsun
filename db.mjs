@@ -36,6 +36,33 @@ export function openDatabase(dbPath = join(__dirname, 'pensums.db')) {
  * Inserts or updates a university by snies_code and returns its row id.
  */
 export function upsertUniversity(db, uni) {
+  if (uni.ror_id) {
+    const existing = db.prepare('SELECT id FROM universities WHERE ror_id = ?').get(uni.ror_id);
+    if (existing) {
+      db.prepare(`
+        UPDATE universities SET
+          snies_code = COALESCE(snies_code, ?),
+          country_code = ?,
+          name = ?,
+          short_name = ?,
+          city = ?,
+          sector = ?,
+          website_url = ?
+        WHERE id = ?
+      `).run(
+        uni.snies_code ?? null,
+        uni.country_code ?? 'CO',
+        uni.name,
+        uni.short_name,
+        uni.city,
+        uni.sector,
+        uni.website_url ?? null,
+        existing.id
+      );
+      return existing.id;
+    }
+  }
+
   const stmt = db.prepare(`
     INSERT INTO universities (snies_code, ror_id, country_code, name, short_name, city, sector, website_url)
     VALUES (?, ?, ?, ?, ?, ?, ?, ?)

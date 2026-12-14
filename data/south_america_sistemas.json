@@ -1,0 +1,320 @@
+[
+  {
+    "university": {
+      "ror_id": "https://ror.org/0081fs513",
+      "country_code": "AR",
+      "name": "Universidad de Buenos Aires",
+      "short_name": "UBA",
+      "city": "Buenos Aires",
+      "sector": "Pública",
+      "website_url": "https://www.uba.ar"
+    },
+    "program": {
+      "snies_code": "AR-UBA-INF",
+      "name": "Ingeniería en Informática",
+      "degree_title": "Ingeniero(a) en Informática",
+      "modality": "Presencial",
+      "campus": "Buenos Aires",
+      "semesters": 10,
+      "total_credits": 220,
+      "curriculum_url": "https://www.fi.uba.ar/grado/carreras/ingenieria-en-informatica"
+    },
+    "courses": [
+      { "code": "AR-6103", "name": "Análisis Matemático II", "semester": 1, "credits": 8, "component": "Ciencias Básicas" },
+      { "code": "AR-7540", "name": "Algoritmos y Programación I", "semester": 1, "credits": 6, "component": "Núcleo" },
+      { "code": "AR-7541", "name": "Algoritmos y Programación II", "semester": 2, "credits": 6, "component": "Núcleo", "prerequisites": ["AR-7540"] },
+      { "code": "AR-6670", "name": "Estructura del Computador", "semester": 2, "credits": 6, "component": "Núcleo", "prerequisites": ["AR-7540"] },
+      { "code": "AR-7507", "name": "Algoritmos y Programación III", "semester": 3, "credits": 6, "component": "Núcleo", "prerequisites": ["AR-7541"] },
+      { "code": "AR-7508", "name": "Sistemas Operativos", "semester": 4, "credits": 6, "component": "Núcleo", "prerequisites": ["AR-6670", "AR-7541"] },
+      { "code": "AR-7515", "name": "Base de Datos", "semester": 5, "credits": 6, "component": "Núcleo", "prerequisites": ["AR-7507"] },
+      { "code": "AR-7510", "name": "Técnicas de Diseño", "semester": 6, "credits": 6, "component": "Ingeniería de Software", "prerequisites": ["AR-7507"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/00k4v9x79",
+      "country_code": "BO",
+      "name": "Universidad Mayor de San Andrés",
+      "short_name": "UMSA",
+      "city": "La Paz",
+      "sector": "Pública",
+      "website_url": "https://www.umsa.bo"
+    },
+    "program": {
+      "snies_code": "BO-UMSA-SIS",
+      "name": "Ingeniería de Sistemas",
+      "degree_title": "Ingeniero(a) de Sistemas",
+      "modality": "Presencial",
+      "campus": "La Paz",
+      "semesters": 10,
+      "total_credits": 200,
+      "curriculum_url": "https://www.informatica.edu.bo"
+    },
+    "courses": [
+      { "code": "BO-MAT114", "name": "Álgebra Lineal", "semester": 1, "credits": 4, "component": "Ciencias Básicas" },
+      { "code": "BO-INF111", "name": "Programación I", "semester": 1, "credits": 5, "component": "Programación" },
+      { "code": "BO-INF121", "name": "Programación II", "semester": 2, "credits": 5, "component": "Programación", "prerequisites": ["BO-INF111"] },
+      { "code": "BO-INF131", "name": "Estructura de Datos y Algoritmos", "semester": 3, "credits": 5, "component": "Algoritmos", "prerequisites": ["BO-INF121"] },
+      { "code": "BO-INF161", "name": "Diseño y Administración de Base de Datos", "semester": 4, "credits": 5, "component": "Datos", "prerequisites": ["BO-INF131"] },
+      { "code": "BO-INF272", "name": "Taller de Base de Datos", "semester": 5, "credits": 5, "component": "Datos", "prerequisites": ["BO-INF161"] },
+      { "code": "BO-INF281", "name": "Análisis y Diseño de Sistemas", "semester": 6, "credits": 5, "component": "Ingeniería de Software", "prerequisites": ["BO-INF161"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/036rp1748",
+      "country_code": "BR",
+      "name": "Universidade de São Paulo",
+      "short_name": "USP",
+      "city": "São Paulo",
+      "sector": "Pública",
+      "website_url": "https://www5.usp.br"
+    },
+    "program": {
+      "snies_code": "BR-USP-SI",
+      "name": "Sistemas de Informação",
+      "degree_title": "Bacharel em Sistemas de Informação",
+      "modality": "Presencial",
+      "campus": "São Paulo",
+      "semesters": 8,
+      "total_credits": 180,
+      "curriculum_url": "https://www.ime.usp.br/grad/si"
+    },
+    "courses": [
+      { "code": "BR-ACH2001", "name": "Introdução à Programação", "semester": 1, "credits": 4, "component": "Núcleo" },
+      { "code": "BR-ACH2011", "name": "Cálculo I", "semester": 1, "credits": 4, "component": "Matemática" },
+      { "code": "BR-ACH2002", "name": "Introdução à Análise de Algoritmos", "semester": 2, "credits": 4, "component": "Núcleo", "prerequisites": ["BR-ACH2001"] },
+      { "code": "BR-ACH2023", "name": "Algoritmos e Estruturas de Dados I", "semester": 3, "credits": 4, "component": "Núcleo", "prerequisites": ["BR-ACH2002"] },
+      { "code": "BR-ACH2004", "name": "Banco de Dados I", "semester": 4, "credits": 4, "component": "Dados", "prerequisites": ["BR-ACH2023"] },
+      { "code": "BR-ACH2006", "name": "Engenharia de Sistemas de Informação I", "semester": 5, "credits": 4, "component": "Engenharia de Software", "prerequisites": ["BR-ACH2004"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/047gc3g35",
+      "country_code": "CL",
+      "name": "Universidad de Chile",
+      "short_name": "UChile",
+      "city": "Santiago",
+      "sector": "Pública",
+      "website_url": "https://uchile.cl/"
+    },
+    "program": {
+      "snies_code": "CL-UCHILE-CC",
+      "name": "Ingeniería Civil en Computación",
+      "degree_title": "Ingeniero(a) Civil en Computación",
+      "modality": "Presencial",
+      "campus": "Santiago",
+      "semesters": 11,
+      "total_credits": 330,
+      "curriculum_url": "https://ingenieria.uchile.cl/carreras/4977/ingenieria-civil-en-computacion"
+    },
+    "courses": [
+      { "code": "CL-CC1002", "name": "Introducción a la Programación", "semester": 1, "credits": 6, "component": "Plan Común" },
+      { "code": "CL-MA1001", "name": "Introducción al Cálculo", "semester": 1, "credits": 6, "component": "Plan Común" },
+      { "code": "CL-CC3001", "name": "Algoritmos y Estructuras de Datos", "semester": 3, "credits": 6, "component": "Disciplinar", "prerequisites": ["CL-CC1002"] },
+      { "code": "CL-CC3201", "name": "Bases de Datos", "semester": 4, "credits": 6, "component": "Disciplinar", "prerequisites": ["CL-CC3001"] },
+      { "code": "CL-CC4302", "name": "Sistemas Operativos", "semester": 5, "credits": 6, "component": "Disciplinar", "prerequisites": ["CL-CC3001"] },
+      { "code": "CL-CC4401", "name": "Ingeniería de Software", "semester": 6, "credits": 6, "component": "Disciplinar", "prerequisites": ["CL-CC3201"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/01r2c3v86",
+      "country_code": "EC",
+      "name": "Universidad San Francisco de Quito",
+      "short_name": "USFQ",
+      "city": "Quito",
+      "sector": "Privada",
+      "website_url": "https://www.usfq.edu.ec"
+    },
+    "program": {
+      "snies_code": "EC-USFQ-CS",
+      "name": "Ingeniería en Ciencias de la Computación",
+      "degree_title": "Ingeniero(a) en Ciencias de la Computación",
+      "modality": "Presencial",
+      "campus": "Quito",
+      "semesters": 8,
+      "total_credits": 135,
+      "curriculum_url": "https://www.usfq.edu.ec/es/carreras-de-pregrado/ciencias-de-la-computacion"
+    },
+    "courses": [
+      { "code": "EC-CMP1001", "name": "Programación I", "semester": 1, "credits": 3, "component": "Núcleo" },
+      { "code": "EC-MAT1201", "name": "Cálculo I", "semester": 1, "credits": 4, "component": "Ciencias Básicas" },
+      { "code": "EC-CMP2002", "name": "Estructuras de Datos", "semester": 2, "credits": 3, "component": "Núcleo", "prerequisites": ["EC-CMP1001"] },
+      { "code": "EC-CMP3001", "name": "Bases de Datos", "semester": 3, "credits": 3, "component": "Núcleo", "prerequisites": ["EC-CMP2002"] },
+      { "code": "EC-CMP3005", "name": "Sistemas Operativos", "semester": 4, "credits": 3, "component": "Núcleo", "prerequisites": ["EC-CMP2002"] },
+      { "code": "EC-CMP4001", "name": "Ingeniería de Software", "semester": 5, "credits": 3, "component": "Núcleo", "prerequisites": ["EC-CMP3001"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/05d8pm274",
+      "country_code": "GY",
+      "name": "University of Guyana",
+      "short_name": "UG",
+      "city": "Georgetown",
+      "sector": "Pública",
+      "website_url": "https://www.uog.edu.gy/"
+    },
+    "program": {
+      "snies_code": "GY-UG-CS",
+      "name": "BSc in Computer Science",
+      "degree_title": "Bachelor of Science in Computer Science",
+      "modality": "Presencial",
+      "campus": "Georgetown",
+      "semesters": 8,
+      "total_credits": 120,
+      "curriculum_url": "https://fns.uog.edu.gy/departments/department-computer-science"
+    },
+    "courses": [
+      { "code": "GY-CSC1101", "name": "Introduction to Computing", "semester": 1, "credits": 4, "component": "Core" },
+      { "code": "GY-CSC1201", "name": "Programming II", "semester": 2, "credits": 4, "component": "Core", "prerequisites": ["GY-CSC1101"] },
+      { "code": "GY-CSC2101", "name": "Data Structures and Algorithms", "semester": 3, "credits": 4, "component": "Core", "prerequisites": ["GY-CSC1201"] },
+      { "code": "GY-CSC2203", "name": "Database Management Systems", "semester": 4, "credits": 4, "component": "Core", "prerequisites": ["GY-CSC2101"] },
+      { "code": "GY-CSC3102", "name": "Software Engineering", "semester": 5, "credits": 4, "component": "Core", "prerequisites": ["GY-CSC2203"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/03f27y887",
+      "country_code": "PY",
+      "name": "Universidad Nacional de Asunción",
+      "short_name": "UNA",
+      "city": "San Lorenzo",
+      "sector": "Pública",
+      "website_url": "http://www.una.py/"
+    },
+    "program": {
+      "snies_code": "PY-UNA-INF",
+      "name": "Ingeniería Informática",
+      "degree_title": "Ingeniero(a) en Informática",
+      "modality": "Presencial",
+      "campus": "San Lorenzo",
+      "semesters": 10,
+      "total_credits": 240,
+      "curriculum_url": "https://www.pol.una.py/carrera/ingenieria-en-informatica"
+    },
+    "courses": [
+      { "code": "PY-ALG1", "name": "Algoritmos y Estructuras de Datos I", "semester": 1, "credits": 5, "component": "Básico" },
+      { "code": "PY-MAT1", "name": "Cálculo I", "semester": 1, "credits": 5, "component": "Ciencias Básicas" },
+      { "code": "PY-ALG2", "name": "Algoritmos y Estructuras de Datos II", "semester": 2, "credits": 5, "component": "Básico", "prerequisites": ["PY-ALG1"] },
+      { "code": "PY-BD1", "name": "Bases de Datos I", "semester": 4, "credits": 5, "component": "Profesional", "prerequisites": ["PY-ALG2"] },
+      { "code": "PY-IS1", "name": "Ingeniería de Software I", "semester": 5, "credits": 5, "component": "Profesional", "prerequisites": ["PY-BD1"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/006vs7897",
+      "country_code": "PE",
+      "name": "Universidad Nacional Mayor de San Marcos",
+      "short_name": "UNMSM",
+      "city": "Lima",
+      "sector": "Pública",
+      "website_url": "https://www.unmsm.edu.pe/"
+    },
+    "program": {
+      "snies_code": "PE-UNMSM-SIS",
+      "name": "Ingeniería de Sistemas",
+      "degree_title": "Ingeniero(a) de Sistemas",
+      "modality": "Presencial",
+      "campus": "Lima",
+      "semesters": 10,
+      "total_credits": 205,
+      "curriculum_url": "https://sistemas.unmsm.edu.pe"
+    },
+    "courses": [
+      { "code": "PE-20101", "name": "Algorítmica I", "semester": 1, "credits": 4, "component": "Formación Específica" },
+      { "code": "PE-20102", "name": "Cálculo I", "semester": 1, "credits": 4, "component": "Estudios Generales" },
+      { "code": "PE-20201", "name": "Algorítmica II", "semester": 2, "credits": 4, "component": "Formación Específica", "prerequisites": ["PE-20101"] },
+      { "code": "PE-20301", "name": "Estructura de Datos", "semester": 3, "credits": 4, "component": "Formación Especialidad", "prerequisites": ["PE-20201"] },
+      { "code": "PE-20401", "name": "Base de Datos I", "semester": 4, "credits": 4, "component": "Formación Especialidad", "prerequisites": ["PE-20301"] },
+      { "code": "PE-20501", "name": "Ingeniería de Software", "semester": 5, "credits": 4, "component": "Formación Especialidad", "prerequisites": ["PE-20401"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/02m8qhj08",
+      "country_code": "SR",
+      "name": "Anton de Kom University of Suriname",
+      "short_name": "AdeKUS",
+      "city": "Paramaribo",
+      "sector": "Pública",
+      "website_url": "http://www.uvs.edu/"
+    },
+    "program": {
+      "snies_code": "SR-ADEKUS-CS",
+      "name": "BSc Computer Science / ICT",
+      "degree_title": "Bachelor of Science in ICT",
+      "modality": "Presencial",
+      "campus": "Paramaribo",
+      "semesters": 8,
+      "total_credits": 180,
+      "curriculum_url": "https://www.uvs.edu/"
+    },
+    "courses": [
+      { "code": "SR-CS101", "name": "Introduction to Programming", "semester": 1, "credits": 5, "component": "Core" },
+      { "code": "SR-CS102", "name": "Discrete Mathematics", "semester": 1, "credits": 5, "component": "Mathematics" },
+      { "code": "SR-CS201", "name": "Data Structures and Algorithms", "semester": 2, "credits": 5, "component": "Core", "prerequisites": ["SR-CS101"] },
+      { "code": "SR-CS301", "name": "Database Systems", "semester": 3, "credits": 5, "component": "Core", "prerequisites": ["SR-CS201"] },
+      { "code": "SR-CS401", "name": "Software Engineering", "semester": 4, "credits": 5, "component": "Core", "prerequisites": ["SR-CS301"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/030bbe882",
+      "country_code": "UY",
+      "name": "Universidad de la República de Uruguay",
+      "short_name": "Udelar",
+      "city": "Montevideo",
+      "sector": "Pública",
+      "website_url": "https://udelar.edu.uy"
+    },
+    "program": {
+      "snies_code": "UY-UDELAR-COMP",
+      "name": "Ingeniería en Computación",
+      "degree_title": "Ingeniero(a) en Computación",
+      "modality": "Presencial",
+      "campus": "Montevideo",
+      "semesters": 10,
+      "total_credits": 450,
+      "curriculum_url": "https://www.fing.edu.uy/carreras/grado/ingenieria-en-computacion"
+    },
+    "courses": [
+      { "code": "UY-1310", "name": "Programación 1", "semester": 1, "credits": 10, "component": "Computación" },
+      { "code": "UY-1020", "name": "Cálculo Diferencial e Integral en Una Variable", "semester": 1, "credits": 13, "component": "Matemática" },
+      { "code": "UY-1321", "name": "Programación 2", "semester": 2, "credits": 12, "component": "Computación", "prerequisites": ["UY-1310"] },
+      { "code": "UY-1324", "name": "Programación 3", "semester": 3, "credits": 12, "component": "Computación", "prerequisites": ["UY-1321"] },
+      { "code": "UY-1325", "name": "Fundamentos de Bases de Datos", "semester": 4, "credits": 15, "component": "Computación", "prerequisites": ["UY-1324"] },
+      { "code": "UY-1330", "name": "Taller de Programación", "semester": 5, "credits": 15, "component": "Computación", "prerequisites": ["UY-1324"] }
+    ]
+  },
+  {
+    "university": {
+      "ror_id": "https://ror.org/05kacnm89",
+      "country_code": "VE",
+      "name": "Universidad Central de Venezuela",
+      "short_name": "UCV",
+      "city": "Caracas",
+      "sector": "Pública",
+      "website_url": "http://www.ucv.ve/"
+    },
+    "program": {
+      "snies_code": "VE-UCV-COMP",
+      "name": "Ingeniería de Sistemas / Computación",
+      "degree_title": "Licenciado(a) en Computación",
+      "modality": "Presencial",
+      "campus": "Caracas",
+      "semesters": 10,
+      "total_credits": 180,
+      "curriculum_url": "http://www.ciens.ucv.ve/escueladecomputacion"
+    },
+    "courses": [
+      { "code": "VE-6101", "name": "Algoritmos y Programación", "semester": 1, "credits": 5, "component": "Básica" },
+      { "code": "VE-8206", "name": "Matemáticas I", "semester": 1, "credits": 5, "component": "Matemática" },
+      { "code": "VE-6102", "name": "Algoritmos y Estructuras de Datos", "semester": 2, "credits": 5, "component": "Básica", "prerequisites": ["VE-6101"] },
+      { "code": "VE-6201", "name": "Base de Datos", "semester": 4, "credits": 5, "component": "Profesional", "prerequisites": ["VE-6102"] },
+      { "code": "VE-6301", "name": "Ingeniería de Software", "semester": 5, "credits": 5, "component": "Profesional", "prerequisites": ["VE-6201"] }
+    ]
+  }
+]

@@ -5,11 +5,13 @@ import { fileURLToPath } from 'node:url';
 import { openDatabase } from '../db.mjs';
 import { importProgramFromFile, importProgramFromPayload, validateProgramPayload } from '../import_program.mjs';
 import { saveGlobalUniversities } from '../sync_universities_openalex.mjs';
+import { importSouthAmericaDataset } from '../import_south_america.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const UNAL_JSON = join(__dirname, '..', 'data', 'unal_sistemas.json');
 const UNIMINUTO_JSON = join(__dirname, '..', 'data', 'uniminuto_administracion.json');
 const UNIMINUTO_SIS_JSON = join(__dirname, '..', 'data', 'uniminuto_sistemas_bogota.json');
+const PUJ_JSON = join(__dirname, '..', 'data', 'puj_sistemas.json');
 const UCM_JSON = join(__dirname, '..', 'data', 'ucm_ade.json');
 
 test('importa el pensum completo de UNAL Sistemas (165 créditos, 10 semestres) en modo estricto', () => {
@@ -253,6 +255,44 @@ test('importa el pensum oficial de UNIMINUTO Ingeniería de Sistemas Bogotá (SN
     const prog = db.prepare('SELECT campus, modality FROM programs WHERE id = ?').get(programId);
     assert.equal(prog.campus, 'Bogotá D.C.');
     assert.equal(prog.modality, 'A Distancia');
+  } finally {
+    db.close();
+  }
+});
+
+test('importa el pensum completo de PUJ Ingeniería de Sistemas (SNIES 947, 138 créditos, 8 semestres)', () => {
+  const db = openDatabase(':memory:');
+  try {
+    const { programId, validation } = importProgramFromFile(db, PUJ_JSON, { strict: true });
+
+    assert.equal(validation.errors.length, 0);
+    assert.equal(validation.warnings.length, 0);
+    assert.equal(validation.summary.courseCount, 52);
+    assert.equal(validation.summary.totalCredits, 138);
+    assert.equal(validation.summary.semestersCovered, 8);
+
+    const prog = db.prepare('SELECT campus, semesters FROM programs WHERE id = ?').get(programId);
+    assert.equal(prog.campus, 'Bogotá D.C.');
+    assert.equal(prog.semesters, 8);
+  } finally {
+    db.close();
+  }
+});
+
+test('cubre los 12 países de Suramérica con al menos un programa de Ingeniería de Sistemas / Computación', () => {
+  const db = openDatabase(':memory:');
+  try {
+    importProgramFromFile(db, PUJ_JSON, { strict: true });
+    importSouthAmericaDataset(db);
+
+    const countries = db.prepare(`
+      SELECT DISTINCT u.country_code
+      FROM programs p
+      JOIN universities u ON u.id = p.university_id
+      ORDER BY u.country_code
+    `).all().map((r) => r.country_code);
+
+    assert.deepEqual(countries, ['AR', 'BO', 'BR', 'CL', 'CO', 'EC', 'GY', 'PE', 'PY', 'SR', 'UY', 'VE']);
   } finally {
     db.close();
   }

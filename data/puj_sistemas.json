@@ -1,0 +1,83 @@
+{
+  "university": {
+    "snies_code": "1701",
+    "ror_id": "https://ror.org/03etyjw28",
+    "country_code": "CO",
+    "name": "Pontificia Universidad Javeriana",
+    "short_name": "PUJ",
+    "city": "Bogotá D.C.",
+    "sector": "Privada",
+    "website_url": "https://www.javeriana.edu.co"
+  },
+  "program": {
+    "snies_code": "947",
+    "name": "Ingeniería de Sistemas",
+    "degree_title": "Ingeniero(a) de Sistemas",
+    "modality": "Presencial",
+    "campus": "Bogotá D.C.",
+    "semesters": 8,
+    "total_credits": 138,
+    "curriculum_url": "https://www.javeriana.edu.co/carrera-ingenieria-de-sistemas"
+  },
+  "courses": [
+    { "code": "PUJ-101", "name": "Cálculo diferencial", "semester": 1, "credits": 3, "component": "Ciencias Básicas" },
+    { "code": "PUJ-102", "name": "Lógica y matemáticas discretas", "semester": 1, "credits": 3, "component": "Ciencias Básicas" },
+    { "code": "PUJ-103", "name": "Introducción a la programación", "semester": 1, "credits": 3, "component": "Núcleo" },
+    { "code": "PUJ-104", "name": "Pensamiento sistémico", "semester": 1, "credits": 2, "component": "Núcleo" },
+    { "code": "PUJ-105", "name": "Introducción a la ingeniería", "semester": 1, "credits": 2, "component": "Núcleo" },
+    { "code": "PUJ-106", "name": "Fundamentos seguridad de la información", "semester": 1, "credits": 3, "component": "Núcleo" },
+
+    { "code": "PUJ-201", "name": "Cálculo integral", "semester": 2, "credits": 3, "component": "Ciencias Básicas", "prerequisites": ["PUJ-101"] },
+    { "code": "PUJ-202", "name": "Álgebra lineal", "semester": 2, "credits": 3, "component": "Ciencias Básicas", "prerequisites": ["PUJ-101"] },
+    { "code": "PUJ-203", "name": "Programación avanzada", "semester": 2, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-103"] },
+    { "code": "PUJ-204", "name": "Gestión financiera de proyectos de TI", "semester": 2, "credits": 2, "component": "Núcleo" },
+    { "code": "PUJ-205", "name": "Proyecto de diseño en ingeniería", "semester": 2, "credits": 2, "component": "Núcleo", "prerequisites": ["PUJ-105"] },
+    { "code": "PUJ-206", "name": "Arquitectura y organización del computador", "semester": 2, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-102"] },
+    { "code": "PUJ-207", "name": "Electiva I", "semester": 2, "credits": 2, "component": "Electiva", "is_elective": true },
+
+    { "code": "PUJ-301", "name": "Cálculo vectorial", "semester": 3, "credits": 3, "component": "Ciencias Básicas", "prerequisites": ["PUJ-201", "PUJ-202"] },
+    { "code": "PUJ-302", "name": "Base de datos", "semester": 3, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-203"] },
+    { "code": "PUJ-303", "name": "Análisis y diseño de software", "semester": 3, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-203"] },
+    { "code": "PUJ-304", "name": "Comunicación y redes", "semester": 3, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-206"] },
+    { "code": "PUJ-305", "name": "Significación teológica", "semester": 3, "credits": 3, "component": "Formación Integral" },
+    { "code": "PUJ-306", "name": "Electiva II", "semester": 3, "credits": 3, "component": "Electiva", "is_elective": true },
+
+    { "code": "PUJ-401", "name": "Física mecánica", "semester": 4, "credits": 3, "component": "Ciencias Básicas", "prerequisites": ["PUJ-201"] },
+    { "code": "PUJ-402", "name": "Estructuras de datos", "semester": 4, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-203"] },
+    { "code": "PUJ-403", "name": "Sistemas de información", "semester": 4, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-302"] },
+    { "code": "PUJ-404", "name": "Gestión de proyectos de innovación y emprendimiento de TI", "semester": 4, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-204"] },
+    { "code": "PUJ-405", "name": "Fundamentos de la ingeniería de software", "semester": 4, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-303"] },
+    { "code": "PUJ-406", "name": "Sistemas operativos", "semester": 4, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-206"] },
+
+    { "code": "PUJ-501", "name": "Probabilidad y estadística", "semester": 5, "credits": 3, "component": "Ciencias Básicas", "prerequisites": ["PUJ-201"] },
+    { "code": "PUJ-502", "name": "Teoría de la computación", "semester": 5, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-102", "PUJ-402"] },
+    { "code": "PUJ-503", "name": "Proyecto de innovación y emprendimiento", "semester": 5, "credits": 2, "component": "Núcleo", "prerequisites": ["PUJ-404"] },
+    { "code": "PUJ-504", "name": "Introducción a los sistemas distribuidos", "semester": 5, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-304", "PUJ-406"] },
+    { "code": "PUJ-505", "name": "Constitución y derecho civil", "semester": 5, "credits": 2, "component": "Formación Integral" },
+    { "code": "PUJ-506", "name": "Complementaria I", "semester": 5, "credits": 2, "component": "Complementaria", "is_elective": true },
+    { "code": "PUJ-507", "name": "Electiva III", "semester": 5, "credits": 3, "component": "Electiva", "is_elective": true },
+
+    { "code": "PUJ-601", "name": "Ecuaciones diferenciales", "semester": 6, "credits": 3, "component": "Ciencias Básicas", "prerequisites": ["PUJ-301"] },
+    { "code": "PUJ-602", "name": "Optimización y simulación", "semester": 6, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-501"] },
+    { "code": "PUJ-603", "name": "Análisis de algoritmos", "semester": 6, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-402"] },
+    { "code": "PUJ-604", "name": "Desarrollo web", "semester": 6, "credits": 2, "component": "Núcleo", "prerequisites": ["PUJ-302", "PUJ-405"] },
+    { "code": "PUJ-605", "name": "Introducción a la computación móvil", "semester": 6, "credits": 2, "component": "Núcleo", "prerequisites": ["PUJ-405"] },
+    { "code": "PUJ-606", "name": "Fe y compromiso del ingeniero", "semester": 6, "credits": 2, "component": "Formación Integral" },
+    { "code": "PUJ-607", "name": "Complementaria II", "semester": 6, "credits": 2, "component": "Complementaria", "is_elective": true },
+
+    { "code": "PUJ-701", "name": "Análisis numérico", "semester": 7, "credits": 3, "component": "Ciencias Básicas", "prerequisites": ["PUJ-601"] },
+    { "code": "PUJ-702", "name": "Introducción a la Inteligencia Artificial", "semester": 7, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-501", "PUJ-603"] },
+    { "code": "PUJ-703", "name": "Planeación del proyecto final", "semester": 7, "credits": 2, "component": "Núcleo", "prerequisites": ["PUJ-405"] },
+    { "code": "PUJ-704", "name": "Arquitectura de software", "semester": 7, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-405", "PUJ-504"] },
+    { "code": "PUJ-705", "name": "Proyecto social universitario", "semester": 7, "credits": 2, "component": "Formación Integral" },
+    { "code": "PUJ-706", "name": "Ética en la Era de la Información", "semester": 7, "credits": 2, "component": "Formación Integral" },
+    { "code": "PUJ-707", "name": "Énfasis I", "semester": 7, "credits": 3, "component": "Énfasis", "is_elective": true },
+
+    { "code": "PUJ-801", "name": "Electiva de Ciencias Básicas", "semester": 8, "credits": 2, "component": "Ciencias Básicas", "is_elective": true },
+    { "code": "PUJ-802", "name": "Tecnologías digitales emergentes", "semester": 8, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-702"] },
+    { "code": "PUJ-803", "name": "Proyecto de grado", "semester": 8, "credits": 3, "component": "Núcleo", "prerequisites": ["PUJ-703"] },
+    { "code": "PUJ-804", "name": "Gerencia estratégica de TI", "semester": 8, "credits": 2, "component": "Núcleo", "prerequisites": ["PUJ-403"] },
+    { "code": "PUJ-805", "name": "Epistemología de la ingeniería", "semester": 8, "credits": 2, "component": "Formación Integral" },
+    { "code": "PUJ-806", "name": "Énfasis II", "semester": 8, "credits": 3, "component": "Énfasis", "is_elective": true }
+  ]
+}
