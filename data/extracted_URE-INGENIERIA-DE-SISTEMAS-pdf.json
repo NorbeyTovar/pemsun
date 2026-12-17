@@ -1,0 +1,374 @@
+{
+  "university": {
+    "snies_code": "EXT-UNIMONSERRAT",
+    "country_code": "CO",
+    "name": "unimonserrate.edu.co",
+    "short_name": "unimonserrate",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://unimonserrate.edu.co"
+  },
+  "program": {
+    "snies_code": "108253",
+    "name": "Ingenieria De Sistemas",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 10,
+    "total_credits": 175,
+    "curriculum_url": "https://unimonserrate.edu.co/wp-content/uploads/2026/04/BROCHURE-INGENIERIA-DE-SISTEMAS.pdf"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Cálculo diferencial",
+      "semester": 1,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Álgebra Lineal",
+      "semester": 1,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Fundamentos de Programación de Ingeniería de Sistemas",
+      "semester": 1,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Comunicación Oral y Escrita",
+      "semester": 1,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Inglés I",
+      "semester": 1,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-6",
+      "name": "Proyecto de Vida I",
+      "semester": 1,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Cálculo integral",
+      "semester": 2,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Física mecánica",
+      "semester": 2,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Teoría General de Sistemas",
+      "semester": 2,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Programación I",
+      "semester": 2,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "Inglés II",
+      "semester": 2,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Proyecto de vida II",
+      "semester": 2,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-13",
+      "name": "Física Eléctrica",
+      "semester": 3,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Programación II",
+      "semester": 3,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-15",
+      "name": "Estructura de Datos",
+      "semester": 3,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "Inglés III",
+      "semester": 3,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Proyecto de vida III",
+      "semester": 3,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "Ecuaciones diferenciales",
+      "semester": 4,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Programación III",
+      "semester": 4,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Base de Datos I",
+      "semester": 4,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "Inglés IV",
+      "semester": 4,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Proyecto de vida IV",
+      "semester": 4,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Delitos y Legalización TI",
+      "semester": 7,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Redes II",
+      "semester": 7,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Sistemas",
+      "semester": 7,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Diseño de Arquitectura de Seguridad de TI",
+      "semester": 8,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-27",
+      "name": "Redes III",
+      "semester": 8,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-28",
+      "name": "Creación de Empresas",
+      "semester": 8,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Arquitectura de Computadores",
+      "semester": 5,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "Sistemas de Información",
+      "semester": 5,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Base de Datos II",
+      "semester": 5,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-32",
+      "name": "Proyecto de Vida V",
+      "semester": 5,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-33",
+      "name": "Formulario y Evaluación de Proyectos",
+      "semester": 10,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Desarrollo Sostenible",
+      "semester": 10,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-35",
+      "name": "Opción de Grado II",
+      "semester": 10,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Análisis Forense",
+      "semester": 10,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-37",
+      "name": "Auditoría de Seguridad de TI",
+      "semester": 10,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-38",
+      "name": "Opción de Grado I",
+      "semester": 9,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-39",
+      "name": "Seguridad en Redes",
+      "semester": 9,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-40",
+      "name": "Seguridad en Base de Datos",
+      "semester": 9,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-41",
+      "name": "Métodos Numéricos",
+      "semester": 6,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-42",
+      "name": "Redes I",
+      "semester": 6,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-43",
+      "name": "Sistemas",
+      "semester": 6,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-44",
+      "name": "Proyecto de vida VI",
+      "semester": 6,
+      "credits": 0,
+      "component": "de las Redes y las Telecomunicaciones.",
+      "is_elective": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "university": {
+    "snies_code": "1813",
+    "ror_id": "https://ror.org/02mhbdp94",
+    "country_code": "CO",
+    "name": "Universidad de los Andes",
+    "short_name": "Uniandes",
+    "city": "Bogotá D.C.",
+    "sector": "Privada",
+    "website_url": "https://www.uniandes.edu.co"
+  },
+  "program": {
+    "snies_code": "117636",
+    "name": "Ciencia de Datos",
+    "degree_title": "Científico(a) de Datos",
+    "modality": "Presencial",
+    "campus": "Bogotá D.C.",
+    "semesters": 8,
+    "total_credits": 124,
+    "curriculum_url": "https://cienciadedatos.uniandes.edu.co/sites/ingenieria/files/2026-05/Plan%20Estudios_01.pdf",
+    "tuition_per_semester": 28690000,
+    "tuition_currency": "COP",
+    "tuition_year": 2027,
+    "tuition_notes": "Matrícula completa (>=10 créditos): $28.690.000 COP. Media matrícula (5-9 créditos): 50% ($14.345.000 COP). Cuarto de matrícula (<=4 créditos): 25% ($7.172.500 COP).",
+    "tuition_url": "https://matriculas.uniandes.edu.co/pregrado/valores-pregrado"
+  },
+  "courses": [
+    { "code": "DATA-1001", "name": "Introducción a la Ciencia de Datos", "semester": 1, "credits": 3, "component": "Fundamentación Disciplinar" },
+    { "code": "ISIS-1221", "name": "Introducción a la Programación", "semester": 1, "credits": 3, "component": "Fundamentación Disciplinar" },
+    { "code": "MATE-1201", "name": "Precálculo", "semester": 1, "credits": 3, "component": "Fundamentación Disciplinar" },
+    { "code": "DATA-CTX1", "name": "Contexto y Ciencia de Datos I", "semester": 1, "credits": 3, "component": "Fundamentación Disciplinar" },
+    { "code": "CCOM-1100", "name": "Pensar, comunicar y colaborar", "semester": 1, "credits": 3, "component": "Educación General" },
+
+    { "code": "DATA-1002", "name": "Aplicaciones en Ciencia de Datos", "semester": 2, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-1001"] },
+    { "code": "ISIS-1225", "name": "Estructura de Datos y Algoritmos", "semester": 2, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["ISIS-1221"] },
+    { "code": "MATE-1203", "name": "Cálculo Diferencial", "semester": 2, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["MATE-1201"] },
+    { "code": "DATA-CTX2", "name": "Contexto y Ciencia de Datos II", "semester": 2, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-CTX1"] },
+    { "code": "CBU-01", "name": "CBU 1", "semester": 2, "credits": 3, "component": "Educación General", "is_elective": true },
+    { "code": "CCDE-1101", "name": "Constitución y Democracia", "semester": 2, "credits": 3, "component": "Educación General" },
+
+    { "code": "ISIS-1511", "name": "Fundamentos de Bases de Datos", "semester": 3, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["ISIS-1225"] },
+    { "code": "MATE-1105", "name": "Álgebra Lineal I", "semester": 3, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["MATE-1203"] },
+    { "code": "MATE-1214", "name": "Cálculo Integral", "semester": 3, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["MATE-1203"] },
+    { "code": "DATA-PROB", "name": "Probabilidad y Estadística", "semester": 3, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["MATE-1203"] },
+    { "code": "CLE-01", "name": "CLE 1", "semester": 3, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DATA-2001", "name": "Plataformas para Ciencia de Datos", "semester": 4, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["ISIS-1511"] },
+    { "code": "MATE-0000", "name": "Matemáticas para Ciencia de Datos", "semester": 4, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["MATE-1105", "MATE-1214"] },
+    { "code": "DATA-OPT", "name": "Optimización", "semester": 4, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["MATE-1105", "MATE-1214"] },
+    { "code": "DATA-REG", "name": "Análisis de Regresión", "semester": 4, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-PROB"] },
+    { "code": "CLE-02", "name": "CLE 2", "semester": 4, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DATA-2011", "name": "Gestión y Gobernanza de Datos I", "semester": 5, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-2001"] },
+    { "code": "DATA-PROY", "name": "Gestión de Proyectos", "semester": 5, "credits": 3, "component": "Fundamentación Disciplinar" },
+    { "code": "DATA-ML1", "name": "Introducción al Machine Learning", "semester": 5, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-REG", "MATE-0000"] },
+    { "code": "CPI-01", "name": "Curso CPI I", "semester": 5, "credits": 3, "component": "Profundización Interdisciplinar", "is_elective": true },
+    { "code": "CBU-02", "name": "CBU 2", "semester": 5, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DATA-ML2", "name": "Aprendizaje Supervisado", "semester": 6, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-ML1"] },
+    { "code": "DATA-IA", "name": "Inteligencia Artificial", "semester": 6, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-ML1"] },
+    { "code": "CPI-02", "name": "Curso CPI II", "semester": 6, "credits": 3, "component": "Profundización Interdisciplinar", "is_elective": true },
+    { "code": "CPI-03", "name": "Curso CPI III", "semester": 6, "credits": 3, "component": "Profundización Interdisciplinar", "is_elective": true },
+    { "code": "CBU-03", "name": "CBU 3", "semester": 6, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DATA-ML3", "name": "Aprendizaje no Supervisado", "semester": 7, "credits": 3, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-ML2"] },
+    { "code": "CPI-04", "name": "Curso CPI IV", "semester": 7, "credits": 3, "component": "Profundización Interdisciplinar", "is_elective": true },
+    { "code": "CPI-05", "name": "Curso CPI V", "semester": 7, "credits": 3, "component": "Profundización Interdisciplinar", "is_elective": true },
+    { "code": "CPI-06", "name": "Curso CPI VI", "semester": 7, "credits": 3, "component": "Profundización Interdisciplinar", "is_elective": true },
+    { "code": "DATA-EL1", "name": "Electiva Ciencia de Datos I", "semester": 7, "credits": 3, "component": "Electivas", "is_elective": true },
+    { "code": "DATA-EL2", "name": "Electiva Ciencia de Datos II", "semester": 7, "credits": 1, "component": "Electivas", "is_elective": true },
+
+    { "code": "DATA-GRADO", "name": "Opción de Grado", "semester": 8, "credits": 6, "component": "Fundamentación Disciplinar", "prerequisites": ["DATA-ML3"] },
+    { "code": "CPI-07", "name": "Curso CPI VII", "semester": 8, "credits": 3, "component": "Profundización Interdisciplinar", "is_elective": true },
+    { "code": "CBU-04", "name": "CBU 4", "semester": 8, "credits": 3, "component": "Educación General", "is_elective": true },
+    { "code": "CBU-05", "name": "CBU 5", "semester": 8, "credits": 3, "component": "Educación General", "is_elective": true }
+  ]
+}

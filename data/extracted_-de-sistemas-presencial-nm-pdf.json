@@ -1,0 +1,406 @@
+{
+  "university": {
+    "snies_code": "EXT-UNIVERSIDADE",
+    "country_code": "CO",
+    "name": "universidadean.edu.co",
+    "short_name": "universidadean",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://universidadean.edu.co"
+  },
+  "program": {
+    "snies_code": "1984",
+    "name": "Ingeniería de Sistemas",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 8,
+    "total_credits": 138,
+    "curriculum_url": "https://universidadean.edu.co/sites/default/files/educacion_formal/pregrado_nm/ingenieria-de-sistemas-presencial-nm.pdf"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Cálculo Diferencial",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Ingenium for a Better World",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Álgebra Lineal",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Algoritmos y Programación",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Ciudadano Global y Ético",
+      "semester": 1,
+      "credits": 4,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-6",
+      "name": "Real Maths",
+      "semester": 1,
+      "credits": 2,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Cálculo Integral",
+      "semester": 2,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Física Mecánica",
+      "semester": 2,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Química General",
+      "semester": 2,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Nuclear Cr. 3",
+      "semester": 2,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "El Poder de las Probabilidades",
+      "semester": 2,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Ecuaciones Diferenciales",
+      "semester": 2,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-13",
+      "name": "Física Electromagnetismo",
+      "semester": 3,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Bases de Datos",
+      "semester": 3,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-15",
+      "name": "Probabilidad y Estadística Inferencial",
+      "semester": 3,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "DataXperience",
+      "semester": 3,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Idioma III",
+      "semester": 3,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "Cálculo Multivariado",
+      "semester": 3,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Biología General",
+      "semester": 4,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Estructura de Datos",
+      "semester": 4,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "Nuclear Arquitectura de Computadores y Sistemas Operativos Cr. 3 Trend + Tech",
+      "semester": 4,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Idioma II",
+      "semester": 4,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Métodos Numéricos",
+      "semester": 4,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Matemáticas Discretas",
+      "semester": 4,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Seguridad integral Ti",
+      "semester": 5,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Redes I",
+      "semester": 5,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-27",
+      "name": "Power Skills para Potenciar tu Futuro",
+      "semester": 5,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-28",
+      "name": "Ser Emprendedor = Actor de Cambio",
+      "semester": 5,
+      "credits": 2,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Idioma IV",
+      "semester": 5,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "Sistemas de Información",
+      "semester": 5,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Desarrollo Web y Móvil",
+      "semester": 6,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-32",
+      "name": "Conexión Ambiental y Resiliencia Global",
+      "semester": 6,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-33",
+      "name": "Funding Leaders",
+      "semester": 6,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Redes II",
+      "semester": 6,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-35",
+      "name": "Tecnologías Disruptivas",
+      "semester": 6,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Arquitectura de Software",
+      "semester": 6,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-37",
+      "name": "Gestión de Proyectos",
+      "semester": 6,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-38",
+      "name": "Seminario de Investigación",
+      "semester": 7,
+      "credits": 2,
+      "component": "Req. grado",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-39",
+      "name": "SosTECnibilidad 360",
+      "semester": 7,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-40",
+      "name": "Startup Impacta",
+      "semester": 7,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-41",
+      "name": "Electiva I",
+      "semester": 7,
+      "credits": 3,
+      "component": "Electiva",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-42",
+      "name": "Electiva II",
+      "semester": 7,
+      "credits": 3,
+      "component": "Electiva",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-43",
+      "name": "Electiva III",
+      "semester": 7,
+      "credits": 3,
+      "component": "Electiva",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-44",
+      "name": "Proyecto de Grado",
+      "semester": 8,
+      "credits": 3,
+      "component": "Req. grado",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-45",
+      "name": "Práctica Profesional",
+      "semester": 8,
+      "credits": 3,
+      "component": "Req. grado",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-46",
+      "name": "Sandbox para Emprendedores",
+      "semester": 8,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-47",
+      "name": "Formación Integral I",
+      "semester": 8,
+      "credits": 2,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-48",
+      "name": "Formación Integral II",
+      "semester": 8,
+      "credits": 2,
+      "component": "Transversal",
+      "is_elective": false
+    }
+  ]
+}

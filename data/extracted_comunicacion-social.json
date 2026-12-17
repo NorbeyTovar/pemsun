@@ -1,0 +1,710 @@
+{
+  "university": {
+    "snies_code": "EXT-USANTOTOMASE",
+    "country_code": "CO",
+    "name": "usantotomas.edu.co",
+    "short_name": "usantotomas",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://usantotomas.edu.co"
+  },
+  "program": {
+    "snies_code": "EXT-COMUNICACION-SOCIAL",
+    "name": "Comunicación Social",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 9,
+    "total_credits": 171,
+    "curriculum_url": "https://usantotomas.edu.co/comunicacion-social"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Introducción a la Investigación en Comunicación",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Teorías de la Comunicación I",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Taller de Escritura",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Análisis de la Realidad en Contextos de Paz",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Planteamiento de Problemas de Investigación en Comunicación",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-6",
+      "name": "Teorías de la Comunicación II",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Taller de Producción de Textos",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Análisis de Narrativas y Lenguajes Mediáticos",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Teorías de la Paz",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Pensamiento Lógico",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "Antropología",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Inglés I",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-13",
+      "name": "Métodos y Técnicas de Investigación en Comunicación",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Comunicación y Lenguaje",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-15",
+      "name": "Taller de Argumentación",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "Imagen Fija",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Praxis para la Paz",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "Epistemología",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Inglés II",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Read More About This Session",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "Diálogos y Construcción de Marcos Teóricos en Comunicación",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Comunicación en América Latina (Actores y Movimientos Sociales)",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Semiótica",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Literatura Colombiana y Latinoamericana",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Comunicación Gráfica e Impresa",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Comunicación y Producción Sonora",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-27",
+      "name": "Gestión de Proyectos en Comunicación",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-28",
+      "name": "Cultura Teológica",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Inglés III",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "Read More About This Session",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Análisis de Datos y Construcción de Matrices de Investigación en Comunicación",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-32",
+      "name": "Historia, Globalización y Cultura",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-33",
+      "name": "Taller de Redacción y Producción de Textos Académicos",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Comunicación y Producción Audiovisual Comunicación Estratégica",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-35",
+      "name": "Filosofía Política",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Inglés IV",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-37",
+      "name": "El Trabajo de Campo de la Investigación en Comunicación",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-38",
+      "name": "Introducción a los Campos Profesionales",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-39",
+      "name": "Comunicación y Producción Multimedia",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-40",
+      "name": "Teoría y Producción Transmedia",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-41",
+      "name": "Gestión y Estrategias para la Paz",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-42",
+      "name": "Ética",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-43",
+      "name": "Comunicación en Conflicto",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-44",
+      "name": "Formulación y Gestión de Proyectos I",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-45",
+      "name": "Legislación en Comunicación",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-46",
+      "name": "Comunicación, Discurso y Realidad",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-47",
+      "name": "Estrategias Comunicativas para la Paz",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-48",
+      "name": "Seminario de Comunicación en Conflicto",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-49",
+      "name": "Inglés VI",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-50",
+      "name": "Comunicación Organizacional",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-51",
+      "name": "Comunicación Organizacional I",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-52",
+      "name": "Pensamiento Estratégico",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-53",
+      "name": "Desarrollo Empresarial",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-54",
+      "name": "Seminario en Comunicación Organizacional",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-55",
+      "name": "Comunicación y Educación",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-56",
+      "name": "Educación y Medios I",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-57",
+      "name": "Educación, Interculturalidad y Medios",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-58",
+      "name": "Diseño e Implementación de Estrategias Comunicativas - Educativas",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-59",
+      "name": "Seminario en Comunicación y Educación",
+      "semester": 7,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-60",
+      "name": "Géneros y Estrategias Periodísticas I",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-61",
+      "name": "Comunicación, Conflicto y Periodismo",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-62",
+      "name": "Periodismo Investigativo",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-63",
+      "name": "Seminario de Periodismo Público",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-64",
+      "name": "Comunicación en Conflicto",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-65",
+      "name": "Formulación y Gestión de Proyectos II",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-66",
+      "name": "Estado Sociedad y Cultura",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-67",
+      "name": "Mediación y Resolución de Conflictos",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-68",
+      "name": "Seminario de Profundización de Comunicación en Conflicto",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-69",
+      "name": "Estrategias Comunicativas para la Paz",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-70",
+      "name": "Seminario de Comunicación en Conflicto",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-71",
+      "name": "Comunicación Organizacional",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-72",
+      "name": "Comunicación Organizacional II",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-73",
+      "name": "Gerencia de Comunicación",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-74",
+      "name": "Seminario de Profundización en Comunicación Organizacional",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-75",
+      "name": "Comunicación y Educación",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-76",
+      "name": "Educación y Medios II",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-77",
+      "name": "Comunicación, Educación y Campos de Acción",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-78",
+      "name": "Seminario de Profundización en Comunicación Educación",
+      "semester": 8,
+      "credits": 1,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-79",
+      "name": "Géneros y Estrategias Periodísticas II",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-80",
+      "name": "Estrategias Comunicativas para Periodismo Público",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-81",
+      "name": "Seminario de Profundización en Periodismo Público",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-82",
+      "name": "Clic para ver los espacios academícos",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-83",
+      "name": "Trabajo de Grado",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-84",
+      "name": "Práctica Profesional",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-85",
+      "name": "Cátedra Opcional",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-86",
+      "name": "Descargar plan de estudios",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    }
+  ]
+}

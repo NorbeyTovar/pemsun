@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { openDatabase } from './db.mjs';
+import { importMallaFromUrl } from './fetch_malla.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const PORT = Number.parseInt(process.env.PORT ?? '3000', 10);
@@ -37,12 +38,15 @@ function readDbSnapshot(dbKey) {
     const hasCountryCode = rawUniversities.length === 0 || 'country_code' in rawUniversities[0];
     const programs = db.prepare(`
       SELECT p.id, p.university_id, p.snies_code, p.name, p.degree_title, p.modality, p.campus,
-             p.semesters, p.total_credits, p.curriculum_url, p.updated_at,
+             p.semesters, p.total_credits, p.curriculum_url,
+             p.tuition_per_semester, p.tuition_currency, p.tuition_year, p.tuition_notes, p.tuition_url,
+             p.updated_at,
              u.short_name AS university_short_name, u.name AS university_name,
-             ${hasCountryCode ? 'u.country_code' : "'CO' AS country_code"}
+             ${hasCountryCode ? 'u.country_code' : "'CO' AS country_code"},
+             (SELECT COUNT(*) FROM courses c WHERE c.program_id = p.id) AS course_count
       FROM programs p
       JOIN universities u ON u.id = p.university_id
-      ORDER BY u.short_name, p.name
+      ORDER BY course_count DESC, u.short_name, p.name
     `).all();
 
     const courses = db.prepare(`
@@ -210,7 +214,7 @@ const HTML_PAGE = `<!doctype html>
           group.items.map(p =>
             '<button type="button" class="nav-prog ' + (p.id === state.selectedProgramId ? 'activa' : '') + '" onclick="selectProgram(' + p.id + ')">' +
               '<span>' + escapeHtml(p.name) + '</span>' +
-              '<span class="nav-prog-sub">' + (p.campus ? escapeHtml(p.campus) + ' · ' : '') + escapeHtml(p.modality) + ' · ' + p.total_credits + ' cr</span>' +
+              '<span class="nav-prog-sub">' + (p.campus ? escapeHtml(p.campus) + ' · ' : '') + (p.total_credits > 0 ? p.total_credits + ' cr · ' : '') + (p.course_count > 0 ? p.course_count + ' mat.' : 'Catálogo') + '</span>' +
             '</button>'
           ).join('') +
         '</div>';
@@ -275,9 +279,16 @@ const HTML_PAGE = `<!doctype html>
           '<button type="button" class="btn-modulo ' + (state.viewTab === 'malla' ? 'activa' : '') + '" onclick="setViewTab(\\'malla\\')">Malla curricular</button>' +
           '<button type="button" class="btn-modulo ' + (state.viewTab === 'mapa' ? 'activa' : '') + '" onclick="setViewTab(\\'mapa\\')">Mapa mundial</button>' +
           '<button type="button" class="btn-modulo ' + (state.viewTab === 'directorio' ? 'activa' : '') + '" onclick="setViewTab(\\'directorio\\')">Directorio (' + state.data.universities.length + ')</button>' +
+          '<button type="button" class="btn-modulo ' + (state.viewTab === 'importar' ? 'activa' : '') + '" onclick="setViewTab(\\'importar\\')">+ Importar malla</button>' +
         '</div>' +
         (state.viewTab === 'malla' ? '<span class="ayuda-prereq">Tip: haz clic en una materia para resaltar sus prerrequisitos</span>' : '') +
       '</div>';
+
+      if (state.viewTab === 'importar') {
+        html += renderImportForm();
+        main.innerHTML = html;
+        return;
+      }
 
       if (state.viewTab === 'mapa') {
         html += renderWorldMap();
@@ -321,14 +332,31 @@ const HTML_PAGE = `<!doctype html>
         (prog.campus ? '<span class="chip-filtro">Sede / Ciudad: <strong>' + escapeHtml(prog.campus) + '</strong></span>' : '') +
         '<span class="chip-filtro">Modalidad: <strong>' + escapeHtml(prog.modality) + '</strong></span>' +
         '<span class="chip-filtro">Periodos: <strong>' + prog.semesters + '</strong></span>' +
-        '<span class="chip-filtro">Créditos plan: <strong>' + prog.total_credits + '</strong>' +
-          (sumCredits !== prog.total_credits
-            ? ' (' + mandatoryCredits + ' obligatorios + ' + electiveCredits + ' catálogo optativas)'
-            : ' (completos)') +
-        '</span>' +
+        (prog.total_credits > 0
+          ? '<span class="chip-filtro">Créditos plan: <strong>' + prog.total_credits + '</strong>' +
+              (sumCredits > 0 && sumCredits !== prog.total_credits
+                ? ' (' + mandatoryCredits + ' obligatorios + ' + electiveCredits + ' catálogo optativas)'
+                : (sumCredits === prog.total_credits ? ' (completos)' : '')) +
+            '</span>'
+          : '') +
         '<span class="chip-filtro">Materias: <strong>' + allCourses.length + '</strong></span>' +
+        (prog.tuition_per_semester
+          ? '<span class="chip-filtro">Matrícula semestre' + (prog.tuition_year ? ' (' + prog.tuition_year + ')' : '') + ': <strong>$' + Number(prog.tuition_per_semester).toLocaleString('es-CO') + ' ' + escapeHtml(prog.tuition_currency || 'COP') + '</strong>' +
+            (prog.tuition_url ? ' · <a href="' + escapeHtml(prog.tuition_url) + '" target="_blank" rel="noreferrer">Derechos pecuniarios ↗</a>' : '') +
+            '</span>'
+          : '') +
         (prog.curriculum_url ? '<span class="chip-filtro"><a href="' + escapeHtml(prog.curriculum_url) + '" target="_blank" rel="noreferrer">Fuente oficial ↗</a></span>' : '') +
-      '</div>';
+      '</div>' +
+      (prog.tuition_notes ? '<p class="ayuda-prereq" style="margin:-10px 0 16px"><strong>Derechos pecuniarios:</strong> ' + escapeHtml(prog.tuition_notes) + '</p>' : '');
+
+      if (allCourses.length === 0) {
+        html += '<div class="panel" style="max-width:720px">' +
+          '<div class="panel-head"><h2>Programa en catálogo oficial</h2><span class="kpi-badge badge-gold">Solo ficha</span></div>' +
+          '<p style="margin:0;color:var(--suave)">Este programa ya cuenta con código SNIES, duración, créditos y derechos pecuniarios oficiales, pero aún no tiene extraídas sus materias individuales.</p>' +
+        '</div>';
+        main.innerHTML = html;
+        return;
+      }
 
       // Build group names for quick navigation
       const allGroupNames = [];
@@ -396,7 +424,7 @@ const HTML_PAGE = `<!doctype html>
           html += '<article class="panel">' +
             '<div class="panel-head">' +
               '<h2>' + escapeHtml(groupName) + '</h2>' +
-              '<span class="kpi-badge badge-primary">' + groupCredits + ' cr</span>' +
+              (groupCredits > 0 ? '<span class="kpi-badge badge-primary">' + groupCredits + ' cr</span>' : '') +
             '</div>' +
             items.map(c => {
               let cls = 'materia clicable';
@@ -408,7 +436,7 @@ const HTML_PAGE = `<!doctype html>
               return '<div class="' + cls + '" onclick="toggleCourseSelection(' + c.id + ')">' +
                 '<div class="materia-top">' +
                   '<span>' + escapeHtml(c.name) + '</span>' +
-                  '<span class="materia-cr">' + c.credits + ' cr</span>' +
+                  (c.credits > 0 ? '<span class="materia-cr">' + c.credits + ' cr</span>' : '') +
                 '</div>' +
                 '<div class="materia-meta">' +
                   (c.code ? '<span>#' + escapeHtml(c.code) + '</span>' : '') +
@@ -843,6 +871,118 @@ const HTML_PAGE = `<!doctype html>
       globeAnimId = requestAnimationFrame(tick);
     }
 
+    function renderImportForm() {
+      const uniOptions = state.data.universities
+        .map(u => '<option value="' + escapeHtml(u.short_name) + '">' + escapeHtml(u.name) + ' (' + escapeHtml(u.country_code) + ')</option>')
+        .join('');
+
+      return '<div class="import-card">' +
+          '<h2 style="margin:0 0 6px;color:var(--marino)">Importar malla con solo la URL</h2>' +
+          '<p style="margin:0;color:var(--suave);font-size:13px">Pega la URL de la página web (HTML) o el PDF oficial del pensum. El aplicativo detecta automáticamente la universidad, carrera, SNIES, país, materias y créditos.</p>' +
+          '<form id="import-form" onsubmit="submitImportForm(event)">' +
+            '<div class="form-grid">' +
+              '<div class="form-field full">' +
+                '<label for="imp-url">URL de la página web de la carrera (o PDF directo) *</label>' +
+                '<input id="imp-url" type="url" required placeholder="https://usantotomas.edu.co/arquitectura" />' +
+              '</div>' +
+              '<div class="form-field full">' +
+                '<label for="imp-pdf-url">URL del PDF de apoyo (opcional)</label>' +
+                '<input id="imp-pdf-url" type="url" placeholder="https://.../plan-de-estudios.pdf (si la web no enlaza el PDF o quieres forzar uno)" />' +
+              '</div>' +
+              '<div class="form-field">' +
+                '<label for="imp-target">Guardar en</label>' +
+                '<select id="imp-target">' +
+                  '<option value="local">Colombia (pensums.db)</option>' +
+                  '<option value="global">Global (pensums_global.db)</option>' +
+                  '<option value="both" selected>Ambas bases</option>' +
+                '</select>' +
+              '</div>' +
+            '</div>' +
+            '<details style="margin-top:14px">' +
+              '<summary style="cursor:pointer;font-size:12.5px;font-weight:600;color:var(--azul)">Ajustes manuales (opcional — se detectan automáticamente)</summary>' +
+              '<div class="form-grid" style="margin-top:10px">' +
+                '<div class="form-field">' +
+                  '<label for="imp-uni">Universidad</label>' +
+                  '<input id="imp-uni" list="uni-datalist" placeholder="Auto por dominio o nombre..." />' +
+                  '<datalist id="uni-datalist">' + uniOptions + '</datalist>' +
+                '</div>' +
+                '<div class="form-field">' +
+                  '<label for="imp-prog">Nombre del programa</label>' +
+                  '<input id="imp-prog" type="text" placeholder="Auto desde título / PDF..." />' +
+                '</div>' +
+                '<div class="form-field">' +
+                  '<label for="imp-snies">Código SNIES / Externo</label>' +
+                  '<input id="imp-snies" type="text" placeholder="Auto si aparece en el documento..." />' +
+                '</div>' +
+                '<div class="form-field">' +
+                  '<label for="imp-campus">Sede / Ciudad</label>' +
+                  '<input id="imp-campus" type="text" placeholder="Auto desde la universidad..." />' +
+                '</div>' +
+                '<div class="form-field">' +
+                  '<label for="imp-country">País (ISO)</label>' +
+                  '<input id="imp-country" type="text" placeholder="Auto (.co, .es, etc.)" maxlength="2" />' +
+                '</div>' +
+              '</div>' +
+            '</details>' +
+            '<div class="form-actions">' +
+              '<button id="imp-btn" type="submit" class="btn-primario">Descargar e importar malla</button>' +
+              '<span style="font-size:12px;color:var(--suave)">Soporta HTML (PUJ, UCM, tablas) y PDFs con texto.</span>' +
+            '</div>' +
+          '</form>' +
+          '<div id="imp-status"></div>' +
+        '</div>';
+    }
+
+    async function submitImportForm(evt) {
+      evt.preventDefault();
+      const btn = document.getElementById('imp-btn');
+      const statusEl = document.getElementById('imp-status');
+      btn.disabled = true;
+      btn.textContent = 'Extrayendo malla...';
+      statusEl.innerHTML = '';
+
+      const target = document.getElementById('imp-target').value;
+      const body = {
+        url: document.getElementById('imp-url').value.trim(),
+        pdfUrl: document.getElementById('imp-pdf-url').value.trim() || undefined,
+        uniQuery: document.getElementById('imp-uni').value.trim() || undefined,
+        progName: document.getElementById('imp-prog').value.trim() || undefined,
+        snies: document.getElementById('imp-snies').value.trim() || undefined,
+        campus: document.getElementById('imp-campus').value.trim() || undefined,
+        country: document.getElementById('imp-country').value.trim().toUpperCase() || undefined,
+        target,
+      };
+
+      try {
+        const res = await fetch('/api/import-url', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body),
+        });
+        const json = await res.json();
+        if (!res.ok) throw new Error(json.error || 'Error al importar');
+
+        const activeDb = target === 'global' ? 'global' : state.db;
+        await loadDb(activeDb);
+        state.viewTab = 'importar';
+        renderMain();
+        document.getElementById('imp-status').innerHTML =
+          '<div class="alert-box alert-ok">' +
+            '<strong>¡Malla importada!</strong> ' + escapeHtml(json.university) + ' · ' + escapeHtml(json.programName) +
+            ' (' + json.summary.courseCount + ' materias, ' + json.summary.totalCredits + ' créditos, origen: ' + escapeHtml(json.sourceType) + '). ' +
+            '<button type="button" class="pill-nav activa" style="margin-left:8px" onclick="selectProgram(' + json.programId + ')">Ver malla importada →</button>' +
+          '</div>';
+      } catch (err) {
+        statusEl.innerHTML = '<div class="alert-box alert-err"><strong>No se pudo importar:</strong> ' + escapeHtml(err.message) + '</div>';
+      } finally {
+        const b = document.getElementById('imp-btn');
+        if (b) {
+          b.disabled = false;
+          b.textContent = 'Descargar e importar malla';
+        }
+      }
+    }
+
     function renderDirectory() {
       const countries = ['ALL', ...new Set(state.data.universities.map(u => u.country_code))];
       const progCountByUni = new Map();
@@ -881,7 +1021,7 @@ const HTML_PAGE = `<!doctype html>
 </body>
 </html>`;
 
-const server = http.createServer((req, res) => {
+const server = http.createServer(async (req, res) => {
   const url = new URL(req.url ?? '/', `http://localhost:${PORT}`);
   if (url.pathname === '/estilo-cadit.css') {
     const css = readFileSync(CSS_PATH, 'utf8');
@@ -893,6 +1033,31 @@ const server = http.createServer((req, res) => {
   if (url.pathname === '/api/world-map') {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
     res.end(WORLD_MAP_JSON);
+    return;
+  }
+
+  if (url.pathname === '/api/import-url' && req.method === 'POST') {
+    const chunks = [];
+    for await (const chunk of req) chunks.push(chunk);
+    try {
+      const body = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+      if (!body.url) throw new Error('Debes indicar una URL.');
+      const targets = body.target === 'both' ? ['local', 'global'] : [body.target === 'global' ? 'global' : 'local'];
+      let lastResult = null;
+      for (const t of targets) {
+        const db = openDatabase(DB_FILES[t]);
+        try {
+          lastResult = await importMallaFromUrl(db, body.url, body);
+        } finally {
+          db.close();
+        }
+      }
+      res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
+      res.end(JSON.stringify(lastResult));
+    } catch (err) {
+      res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
+      res.end(JSON.stringify({ error: err.message }));
+    }
     return;
   }
 

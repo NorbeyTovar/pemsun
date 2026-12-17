@@ -1,0 +1,318 @@
+{
+  "university": {
+    "snies_code": "EXT-UNIVERSIDADE",
+    "country_code": "CO",
+    "name": "universidadean.edu.co",
+    "short_name": "universidadean",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://universidadean.edu.co"
+  },
+  "program": {
+    "snies_code": "116715",
+    "name": "Diseño",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 8,
+    "total_credits": 103,
+    "curriculum_url": "https://universidadean.edu.co/sites/default/files/oferta-academica/planes-de-estudio/carrera-en-diseno.pdf"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Diseño Centrado en el Humano",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Medición de Externalidades",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Regenerative and Sustainable Design",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Estrategias de Negociación",
+      "semester": 1,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Neuromarketing y Comportamiento del Consumidor",
+      "semester": 1,
+      "credits": 3,
+      "component": "Electiva",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-6",
+      "name": "Service Design",
+      "semester": 2,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Gerencia Estratégica Cr. 2 Soluciones Basadas en la Naturaleza",
+      "semester": 2,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Dinámicas Humanas",
+      "semester": 2,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Sandbox para Emprendedores",
+      "semester": 2,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Ciudadano Global y Ético",
+      "semester": 2,
+      "credits": 4,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "Idioma III",
+      "semester": 3,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Electiva I",
+      "semester": 3,
+      "credits": 3,
+      "component": "Electiva",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-13",
+      "name": "Real Maths",
+      "semester": 3,
+      "credits": 2,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Nuclear Biología para Diseñar Cr. 3 La Física y el Diseño",
+      "semester": 3,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-15",
+      "name": "Idioma I",
+      "semester": 3,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "Cr. 3 Trend + Tech",
+      "semester": 4,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Cr. 2 Sensibilidad Creativa",
+      "semester": 4,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "SosTecnibilidad 360",
+      "semester": 4,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Nuclear Diseño de Prototipos Cr. 2 Arte y Diseño",
+      "semester": 4,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Idioma II",
+      "semester": 4,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "Cr. 3 Ser Emprendedor = Actor de Cambio",
+      "semester": 5,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Cr. 2 Evolución del Diseño",
+      "semester": 5,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Construcción Ágil de Soluciones",
+      "semester": 5,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Sustainable Materials and Technologies",
+      "semester": 5,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Exploración Empresarial y Buenas Prácticas en Diseño Cr. 2",
+      "semester": 5,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Circular Design",
+      "semester": 6,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-27",
+      "name": "Startup Impacta Cr. 3 Cr. 3 Idioma IV",
+      "semester": 6,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-28",
+      "name": "Cr. 2 Designing for the Future",
+      "semester": 6,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Gestión de Proyectos de Diseño",
+      "semester": 6,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "User Experience Design Cr. 3",
+      "semester": 6,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Systemic Thinking",
+      "semester": 7,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-32",
+      "name": "Procesos y Productos Cr. 3 R2 Cr. 3 El Poderde las Probabilidades",
+      "semester": 7,
+      "credits": 3,
+      "component": "Transversal",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-33",
+      "name": "Cr. 3 Diseño Ancestral",
+      "semester": 7,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Soluciones en Territorio",
+      "semester": 7,
+      "credits": 2,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-35",
+      "name": "Climate Change Adaptation by Design",
+      "semester": 7,
+      "credits": 3,
+      "component": "Nuclear",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Electiva V",
+      "semester": 8,
+      "credits": 3,
+      "component": "Electiva",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-37",
+      "name": "Formación Integral II",
+      "semester": 8,
+      "credits": 2,
+      "component": "Transversal",
+      "is_elective": false
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "university": {
+    "snies_code": "EXT-USANTOTOMASE",
+    "country_code": "CO",
+    "name": "usantotomas.edu.co",
+    "short_name": "usantotomas",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://usantotomas.edu.co"
+  },
+  "program": {
+    "snies_code": "EXT-ADMINISTRACION-DE-EMPRESAS",
+    "name": "Administración de Empresas",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 8,
+    "total_credits": 66,
+    "curriculum_url": "https://usantotomas.edu.co/administracion-de-empresas"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Matemática I",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Inglés I",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Comunicación oral y escrita",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Filosofía institucional",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Pensamiento administrativo",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-6",
+      "name": "Fundamentos de economía",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Contabilidad para las organizaciones",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Matemáticas II",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Inglés II",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Antropología",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "Responsabilidad Social Organizacional",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Teoria de las organizaciónes",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-13",
+      "name": "Microeconomía",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Opcional Institucional",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-15",
+      "name": "Estadística I",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "Ingles III",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Epistemología",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "Negocios Inclusivos y Valor Compartido",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Creatividad e Innovación Organizacional",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Costos y Presupuestos",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "Derecho Constitucional y Administrativo",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Read More About This Session",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Estadística II",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Inglés IV",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Cultura Teológica",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Macroeconomía",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-27",
+      "name": "Análisis Financiero",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-28",
+      "name": "Fundamentos de Mercadeo",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Gestión del Conocimiento y Aprendizaje Organizacional",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "Read More About This Session",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Ingles V",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-32",
+      "name": "Filosofía Política",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-33",
+      "name": "Estrategia",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Ingenieria Económica",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-35",
+      "name": "Investigación de Operaciones",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Derecho Comercial y Tributario",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-37",
+      "name": "Invetigación de Mercados",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-38",
+      "name": "Ingles VI",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-39",
+      "name": "Ética",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-40",
+      "name": "Sistemas de Información Gerencial (Espacio Académico Virtual)",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-41",
+      "name": "Creación de Empresas",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-42",
+      "name": "Habilidades Gerenciales",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-43",
+      "name": "Práctica de Responsabilidad Social Universitaria",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-44",
+      "name": "Profundización I",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-45",
+      "name": "Evaluación Integral de Proyectos",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-46",
+      "name": "Administración de la Producción",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-47",
+      "name": "Derecho Laboral y Seguridad en el Trabajo",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-48",
+      "name": "Gerencia del Talento Humano",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-49",
+      "name": "Opcional Complementaria",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-50",
+      "name": "Negociación Internacional (Espacio académico en inglés)",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-51",
+      "name": "Profundización II",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-52",
+      "name": "Práctica Profesional",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-53",
+      "name": "Profundización III",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-54",
+      "name": "Opciones de Grado",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-55",
+      "name": "Cátedra Henry Didón (Requisito de Grado)",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    }
+  ]
+}

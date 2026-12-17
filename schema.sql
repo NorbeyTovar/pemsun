@@ -23,6 +23,11 @@ CREATE TABLE IF NOT EXISTS programs (
     semesters INTEGER NOT NULL,
     total_credits INTEGER NOT NULL,
     curriculum_url TEXT,
+    tuition_per_semester INTEGER,
+    tuition_currency TEXT DEFAULT 'COP',
+    tuition_year INTEGER,
+    tuition_notes TEXT,
+    tuition_url TEXT,
     updated_at TEXT DEFAULT (datetime('now')),
     FOREIGN KEY (university_id) REFERENCES universities(id) ON DELETE CASCADE
 );

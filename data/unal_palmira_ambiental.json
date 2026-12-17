@@ -1,0 +1,431 @@
+{
+  "university": {
+    "snies_code": "1104",
+    "country_code": "CO",
+    "name": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+    "short_name": "UNAL Palmira",
+    "city": "Palmira",
+    "sector": "Pública",
+    "website_url": "https://www.palmira.unal.edu.co"
+  },
+  "program": {
+    "snies_code": "1104-IAMB",
+    "name": "Ingeniería Ambiental",
+    "degree_title": "Ingeniero(a) Ambiental",
+    "modality": "Presencial",
+    "campus": "Palmira",
+    "semesters": 10,
+    "total_credits": 161,
+    "curriculum_url": "https://pregrado.unal.edu.co/mallas/facultades/FacultadIngenieriaAdministracion/ing_ambiental/"
+  },
+  "courses": [
+    {
+      "code": "1000001",
+      "name": "Matemáticas básicas",
+      "semester": 1,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "1000002",
+      "name": "Lecto-Escritura",
+      "semester": 1,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000785",
+      "name": "Química General",
+      "semester": 1,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "1000009",
+      "name": "Biología General",
+      "semester": 1,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000989",
+      "name": "Seminario Proyecto de Ingeniería I",
+      "semester": 1,
+      "credits": 2,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "UNAL-opt_disc_fun_I",
+      "name": "Asignatura Optativa Fundamentación",
+      "semester": 1,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": true
+    },
+    {
+      "code": "1000004",
+      "name": "Cálculo Diferencial",
+      "semester": 2,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000990",
+      "name": "Química Orgánica",
+      "semester": 2,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "UNAL-l_eleccion1",
+      "name": "Libre Elección",
+      "semester": 2,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion2",
+      "name": "Libre Elección",
+      "semester": 2,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "1000044",
+      "name": "Inglés I",
+      "semester": 2,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "1000005",
+      "name": "Cálculo Integral",
+      "semester": 3,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000837",
+      "name": "Bioquímica",
+      "semester": 3,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000939",
+      "name": "Física: Mecánica",
+      "semester": 3,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "UNAL-opt_disc_fun_II",
+      "name": "Asignatura Optativa Fundamentación",
+      "semester": 3,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion3",
+      "name": "Libre Elección",
+      "semester": 3,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "1000045",
+      "name": "Inglés II",
+      "semester": 3,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "1000007",
+      "name": "Ecuaciones Diferenciales",
+      "semester": 4,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "1000013",
+      "name": "Probabilidad y estadística",
+      "semester": 4,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000991",
+      "name": "Física: Electricidad y Magnetismo",
+      "semester": 4,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000817",
+      "name": "Microbiología",
+      "semester": 4,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "1000046",
+      "name": "Inglés III",
+      "semester": 4,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000937",
+      "name": "Algoritmo y Programación",
+      "semester": 5,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000992",
+      "name": "Topografía y Cartografía",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000942",
+      "name": "Termodinámica",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000883",
+      "name": "Ciencia del Suelo",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000916",
+      "name": "Biogeografía y Demografía",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000940",
+      "name": "Mecánica de Fluidos",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "1000047",
+      "name": "Inglés IV",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000933",
+      "name": "Química Ambiental",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000935",
+      "name": "Sistemas de Información Geográfica Básico",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5001019",
+      "name": "Balance de Materia y Energía",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "UNAL-l_eleccion4",
+      "name": "Libre Elección",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion5",
+      "name": "Libre Elección",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "5000915",
+      "name": "Aguas Residuales",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000932",
+      "name": "Ordenamiento Territorial",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000931",
+      "name": "Operaciones Unitarias",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000925",
+      "name": "Estudios de Impacto Ambiental",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000934",
+      "name": "Residuos Sólidos",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000920",
+      "name": "Economía Ambiental",
+      "semester": 8,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000886",
+      "name": "Hidrología y Climatología",
+      "semester": 8,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "UNAL-l_eleccion6",
+      "name": "Libre Elección",
+      "semester": 8,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-opt_disc_fun_III",
+      "name": "Asignatura Optativa Disciplinar",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-opt_disc_fun_IV",
+      "name": "Asignatura Optativa Disciplinar",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-opt_disc_fun_V",
+      "name": "Asignatura Optativa Disciplinar",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion7",
+      "name": "Libre Elección",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion8",
+      "name": "Libre Elección",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion9",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion10",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion11",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion12",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    }
+  ]
+}

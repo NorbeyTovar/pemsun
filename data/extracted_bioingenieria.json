@@ -1,0 +1,374 @@
+{
+  "university": {
+    "snies_code": "EXT-USANTOTOMASE",
+    "country_code": "CO",
+    "name": "usantotomas.edu.co",
+    "short_name": "usantotomas",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://usantotomas.edu.co"
+  },
+  "program": {
+    "snies_code": "EXT-BIOINGENIERIA",
+    "name": "Bioingeniería",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 8,
+    "total_credits": 136,
+    "curriculum_url": "https://usantotomas.edu.co/bioingenieria"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Algebra Lineal",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Cálculo diferencial",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Lógica de programación",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Biología general",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Introducción a la bioingeniería",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-6",
+      "name": "Filosofía Institucional",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Comunicación oral y escrita I",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Lengua extranjera I",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Cálculo Integral",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Física Mecánica",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "Química General",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Biología Celular y Molecular",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-13",
+      "name": "Circuitos Eléctricos",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Lengua Extranjera II",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-15",
+      "name": "Cálculo Vectorial",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "Electricida y Magnetismo",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Microbiología y Biología de Sistemas",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "Ecología",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Electrónica",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Filosofía Institucional",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "III Comunicación oral y escrita II",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Ecuaciones Diferenciales",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Probabilidad y Estadística",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Fisiología de Sistemas",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Sistemas Digitales",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Ingeniería de los Materiales",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-27",
+      "name": "Persona Humana, Sociedad y Conocimiento",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-28",
+      "name": "Lengua extranjera III",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Investigación en Bioingeniería",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "Señales y Sistemas",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Biomecánica",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-32",
+      "name": "Taller de Fabricación",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-33",
+      "name": "Cátedra Opcional Institucional",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Lengua Extranjera IV",
+      "semester": 5,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-35",
+      "name": "Equipos e Instrumentación Biológica",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Procesamiento de la Información Biológica",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-37",
+      "name": "Instrumentación y Automatización",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-38",
+      "name": "Cultura Teológica y Hecho Religioso",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-39",
+      "name": "Lengua Extranjera V",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-40",
+      "name": "Cátedra Opcional Complementaria",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-41",
+      "name": "Formulación y Evaluación de Proyectos",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-42",
+      "name": "Ingeniería Clínica",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-43",
+      "name": "Ética y Formación Ciudadana",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-44",
+      "name": "Opción de Grado",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    }
+  ]
+}

@@ -26,8 +26,18 @@ export function openDatabase(dbPath = join(__dirname, 'pensums.db')) {
     db.exec("ALTER TABLE universities ADD COLUMN country_code TEXT NOT NULL DEFAULT 'CO'");
   }
   const progCols = db.prepare('PRAGMA table_info(programs)').all();
-  if (!progCols.some((c) => c.name === 'campus')) {
-    db.exec('ALTER TABLE programs ADD COLUMN campus TEXT');
+  const progMigrations = [
+    ['campus', 'ALTER TABLE programs ADD COLUMN campus TEXT'],
+    ['tuition_per_semester', 'ALTER TABLE programs ADD COLUMN tuition_per_semester INTEGER'],
+    ['tuition_currency', "ALTER TABLE programs ADD COLUMN tuition_currency TEXT DEFAULT 'COP'"],
+    ['tuition_year', 'ALTER TABLE programs ADD COLUMN tuition_year INTEGER'],
+    ['tuition_notes', 'ALTER TABLE programs ADD COLUMN tuition_notes TEXT'],
+    ['tuition_url', 'ALTER TABLE programs ADD COLUMN tuition_url TEXT'],
+  ];
+  for (const [col, sql] of progMigrations) {
+    if (!progCols.some((c) => c.name === col)) {
+      db.exec(sql);
+    }
   }
   return db;
 }
@@ -123,9 +133,11 @@ export function upsertProgram(db, universityId, prog) {
   const stmt = db.prepare(`
     INSERT INTO programs (
       university_id, snies_code, name, degree_title, modality, campus,
-      semesters, total_credits, curriculum_url, updated_at
+      semesters, total_credits, curriculum_url,
+      tuition_per_semester, tuition_currency, tuition_year, tuition_notes, tuition_url,
+      updated_at
     )
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
     ON CONFLICT(snies_code) DO UPDATE SET
       university_id = excluded.university_id,
       name = excluded.name,
@@ -135,6 +147,11 @@ export function upsertProgram(db, universityId, prog) {
       semesters = excluded.semesters,
       total_credits = excluded.total_credits,
       curriculum_url = excluded.curriculum_url,
+      tuition_per_semester = excluded.tuition_per_semester,
+      tuition_currency = excluded.tuition_currency,
+      tuition_year = excluded.tuition_year,
+      tuition_notes = excluded.tuition_notes,
+      tuition_url = excluded.tuition_url,
       updated_at = datetime('now')
     RETURNING id
   `);
@@ -147,7 +164,12 @@ export function upsertProgram(db, universityId, prog) {
     prog.campus ?? null,
     prog.semesters,
     prog.total_credits,
-    prog.curriculum_url ?? null
+    prog.curriculum_url ?? null,
+    prog.tuition_per_semester ?? null,
+    prog.tuition_currency ?? 'COP',
+    prog.tuition_year ?? null,
+    prog.tuition_notes ?? null,
+    prog.tuition_url ?? null
   );
   return row.id;
 }

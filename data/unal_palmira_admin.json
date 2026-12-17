@@ -1,0 +1,519 @@
+{
+  "university": {
+    "snies_code": "1104",
+    "country_code": "CO",
+    "name": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+    "short_name": "UNAL Palmira",
+    "city": "Palmira",
+    "sector": "Pública",
+    "website_url": "https://www.palmira.unal.edu.co"
+  },
+  "program": {
+    "snies_code": "1104-ADMI",
+    "name": "Administración de Empresas",
+    "degree_title": "Administrador(a) de Empresas",
+    "modality": "Presencial",
+    "campus": "Palmira",
+    "semesters": 10,
+    "total_credits": 160,
+    "curriculum_url": "https://pregrado.unal.edu.co/mallas/facultades/FacultadIngenieriaAdministracion/admin_empresas/"
+  },
+  "courses": [
+    {
+      "code": "5000877",
+      "name": "Sociología del Trabajo",
+      "semester": 1,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000859",
+      "name": "Fundamentos de la administración y organizaciones",
+      "semester": 1,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000851",
+      "name": "Contabilidad",
+      "semester": 1,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "UNAL-l_eleccion1",
+      "name": "Libre Elección",
+      "semester": 1,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "1000002",
+      "name": "Lecto-Escritura",
+      "semester": 1,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "1000001",
+      "name": "Matemáticas básicas",
+      "semester": 1,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "1000004",
+      "name": "Cálculo Diferencial",
+      "semester": 2,
+      "credits": 4,
+      "component": "Fundamentación",
+      "is_elective": false,
+      "prerequisites": [
+        "1000001"
+      ]
+    },
+    {
+      "code": "5000868",
+      "name": "Matemática financiera",
+      "semester": 2,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000849",
+      "name": "Categorías económicas",
+      "semester": 2,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000852",
+      "name": "Costos",
+      "semester": 2,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000851"
+      ]
+    },
+    {
+      "code": "1000044",
+      "name": "Inglés I",
+      "semester": 2,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000848",
+      "name": "Antropología",
+      "semester": 3,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "1000013",
+      "name": "Probabilidad y estadística",
+      "semester": 3,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": false,
+      "prerequisites": [
+        "1000004"
+      ]
+    },
+    {
+      "code": "5000873",
+      "name": "Planeación y control",
+      "semester": 3,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000859"
+      ]
+    },
+    {
+      "code": "5000875",
+      "name": "Presupuestos",
+      "semester": 3,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000852"
+      ]
+    },
+    {
+      "code": "5000871",
+      "name": "Microeconomía",
+      "semester": 3,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "1000004",
+        "5000849"
+      ]
+    },
+    {
+      "code": "5000866",
+      "name": "Legislación empresarial y laboral",
+      "semester": 3,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "1000045",
+      "name": "Inglés II",
+      "semester": 3,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "1000044"
+      ]
+    },
+    {
+      "code": "5000865",
+      "name": "Legislación ambiental",
+      "semester": 4,
+      "credits": 2,
+      "component": "Fundamentación",
+      "is_elective": false
+    },
+    {
+      "code": "5000992",
+      "name": "Legislación tributaria",
+      "semester": 4,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000867",
+      "name": "Macroeconomía",
+      "semester": 4,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000871"
+      ]
+    },
+    {
+      "code": "5000846",
+      "name": "Administración financiera I",
+      "semester": 4,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000868"
+      ]
+    },
+    {
+      "code": "5000854",
+      "name": "Diseño y dirección organizacional",
+      "semester": 4,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000873"
+      ]
+    },
+    {
+      "code": "1000046",
+      "name": "Inglés III",
+      "semester": 4,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "1000045"
+      ]
+    },
+    {
+      "code": "5000869",
+      "name": "Mercados",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000879",
+      "name": "Teoría organizacional I",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000871",
+        "5000854"
+      ]
+    },
+    {
+      "code": "5000891",
+      "name": "Historia económica, social y política...",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000847",
+      "name": "Administración financiera II",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000846"
+      ]
+    },
+    {
+      "code": "5000864",
+      "name": "Investigación de operaciones",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "1000004"
+      ]
+    },
+    {
+      "code": "1000047",
+      "name": "Inglés IV",
+      "semester": 5,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "1000046"
+      ]
+    },
+    {
+      "code": "5000845",
+      "name": "Administración de personal",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000861",
+      "name": "Gestión de la producción y calidad",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000864"
+      ]
+    },
+    {
+      "code": "5000880",
+      "name": "Teoría organizacional II",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000879"
+      ]
+    },
+    {
+      "code": "UNAL-opt_disc_fun_I",
+      "name": "Asignatura Optativa Fundamentación",
+      "semester": 6,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-opt_disc_fun_II",
+      "name": "Asignatura Optativa Fundamentación",
+      "semester": 6,
+      "credits": 3,
+      "component": "Fundamentación",
+      "is_elective": true,
+      "prerequisites": [
+        "1000013"
+      ]
+    },
+    {
+      "code": "UNAL-l_eleccion2",
+      "name": "Libre Elección",
+      "semester": 6,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "5000993",
+      "name": "Administración pública",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000867"
+      ]
+    },
+    {
+      "code": "5000870",
+      "name": "Métodos de investigación en marketing",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "1000013",
+        "5000869"
+      ]
+    },
+    {
+      "code": "5000856",
+      "name": "Enfoques y modelos administrativos",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000854"
+      ]
+    },
+    {
+      "code": "UNAL-opt_disc_I",
+      "name": "Asignatura Optativa Disciplinar",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion3",
+      "name": "Libre Elección",
+      "semester": 7,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "5000853",
+      "name": "Empresariado y creación de empresas",
+      "semester": 8,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false
+    },
+    {
+      "code": "5000997",
+      "name": "Gestión pública",
+      "semester": 8,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": false,
+      "prerequisites": [
+        "5000993"
+      ]
+    },
+    {
+      "code": "UNAL-opt_disc_II",
+      "name": "Asignatura Optativa Disciplinar",
+      "semester": 8,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true,
+      "prerequisites": [
+        "5000867"
+      ]
+    },
+    {
+      "code": "UNAL-l_eleccion4",
+      "name": "Libre Elección",
+      "semester": 8,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion5",
+      "name": "Libre Elección",
+      "semester": 8,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion6",
+      "name": "Libre Elección",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion7",
+      "name": "Libre Elección",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion8",
+      "name": "Libre Elección",
+      "semester": 9,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion9",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion10",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion11",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    },
+    {
+      "code": "UNAL-l_eleccion12",
+      "name": "Libre Elección",
+      "semester": 10,
+      "credits": 3,
+      "component": "Disciplinar",
+      "is_elective": true
+    }
+  ]
+}

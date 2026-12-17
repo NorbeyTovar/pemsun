@@ -1,0 +1,470 @@
+{
+  "university": {
+    "snies_code": "EXT-UNIMONSERRAT",
+    "country_code": "CO",
+    "name": "unimonserrate.edu.co",
+    "short_name": "unimonserrate",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://unimonserrate.edu.co"
+  },
+  "program": {
+    "snies_code": "EXT--2025-03-PENSUM-PSICOLOGIA-PDF",
+    "name": "PSICOLOGÍA",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 9,
+    "total_credits": 97,
+    "curriculum_url": "https://unimonserrate.edu.co/wp-content/uploads/2025/03/Pensum_psicologia.pdf"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Proyecto de vida I",
+      "semester": 1,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Introducción a la Psicología",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Neurociencias del comportamiento",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Fundamentación epistemológica I: paradigmas en ciencias sociales",
+      "semester": 1,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Fundamentación antropológica",
+      "semester": 1,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-6",
+      "name": "Sexualidad Humana",
+      "semester": 1,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Proyecto de vida II",
+      "semester": 2,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Motivación y emoción",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Sensopercepción y alteraciones del sistema nervioso",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Fundamentación epistemológica II: Conductimos de Primera y Segunda Generación",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "Fundamentación Axiológica",
+      "semester": 2,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Estadística para la investigación en ciencias sociales, humanas y de la salud",
+      "semester": 2,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-13",
+      "name": "Procesos del desarollo en la infancia y juventud",
+      "semester": 2,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Proyecto de vida III",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-15",
+      "name": "Memoria, atención, aprendizaje",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "Pensamiento y lenguaje",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Fundamentación epistemológica III: Conductismos de Tercera y Cuarta Generación",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "Fundamentos de la investigación cuantitativa",
+      "semester": 3,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Fundamentación psicosocial",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Procesos del desarrollo de la adultez y la vejez",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "Proyecto de vida IV",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Psicopatología contextual y dilema psicológico",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Diseño y evaluación psicométrica",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Fundamentación epistemológica IV: enfoque sistémico constructivista y construccionista",
+      "semester": 4,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Fundamentos de la investigación cualitativa",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Optativa I",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-27",
+      "name": "Familias y Contextos",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-28",
+      "name": "Abordajes Psicosociales con el adulto mayor",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Proyecto de vida V",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "Neuropsicología: fundamentos y alteraciones",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Entrevista y Evaluación",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-32",
+      "name": "Atención Psicológica Mediada por Tecnologías I",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-33",
+      "name": "Fundamentos de la investigación emergente",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Optativa II",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-35",
+      "name": "Pedagogía y Ética del Cuiado",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Psicología Política",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-37",
+      "name": "Proyecto de vida VI",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-38",
+      "name": "Psicología Organizacional y Ocupacional",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-39",
+      "name": "Psicología Clínica",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-40",
+      "name": "Psicología Social y Comunitaria",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-41",
+      "name": "Psicología Educativa",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-42",
+      "name": "Atención Psicológica Mediada por Tecnologías II",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-43",
+      "name": "Situaciones de Discapacidad y Capacidades Especiales",
+      "semester": 6,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-44",
+      "name": "Praxis Psicológica y Espiritualidad",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-45",
+      "name": "Autocuidado y prospectiva vital I",
+      "semester": 7,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-46",
+      "name": "Práctica I: Clínica",
+      "semester": 7,
+      "credits": 10,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-47",
+      "name": "Psicología Emprendimiento e Innovación",
+      "semester": 7,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-48",
+      "name": "Psicología, Arte y Corporalidad",
+      "semester": 7,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-49",
+      "name": "Autocuidado y prospectiva vital II",
+      "semester": 8,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-50",
+      "name": "Práctica II: Social y Comunitaria/ clínica/educativa/ organizacional",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-51",
+      "name": "Opción de Grado I",
+      "semester": 8,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-52",
+      "name": "Praxis Psicológica y Saberes",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-53",
+      "name": "Ancestrales",
+      "semester": 8,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-54",
+      "name": "Autocuidado y prospectiva vital III",
+      "semester": 9,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-55",
+      "name": "Práctica III: Social y Comunitaria/ clínica/educativa/ organizacional",
+      "semester": 9,
+      "credits": 0,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-56",
+      "name": "Opción de Grado II",
+      "semester": 9,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    }
+  ]
+}

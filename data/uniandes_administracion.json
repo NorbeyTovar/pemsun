@@ -1,0 +1,86 @@
+{
+  "university": {
+    "snies_code": "1813",
+    "ror_id": "https://ror.org/02mhbdp94",
+    "country_code": "CO",
+    "name": "Universidad de los Andes",
+    "short_name": "Uniandes",
+    "city": "Bogotá D.C.",
+    "sector": "Privada",
+    "website_url": "https://www.uniandes.edu.co"
+  },
+  "program": {
+    "snies_code": "1536",
+    "name": "Administración de Empresas",
+    "degree_title": "Administrador(a) de Empresas",
+    "modality": "Presencial",
+    "campus": "Bogotá D.C.",
+    "semesters": 8,
+    "total_credits": 134,
+    "curriculum_url": "https://administracion.uniandes.edu.co/wp-content/uploads/2026/02/pensum-pregrado-en-administracion-cbus-1.pdf",
+    "tuition_per_semester": 28690000,
+    "tuition_currency": "COP",
+    "tuition_year": 2027,
+    "tuition_notes": "Matrícula completa (>=10 créditos): $28.690.000 COP. Media matrícula (5-9 créditos): 50% ($14.345.000 COP). Cuarto de matrícula (<=4 créditos): 25% ($7.172.500 COP).",
+    "tuition_url": "https://matriculas.uniandes.edu.co/pregrado/valores-pregrado"
+  },
+  "courses": [
+    { "code": "ADMI-1301", "name": "Programación", "semester": 1, "credits": 3, "component": "Analítica y Tecnología" },
+    { "code": "ADMI-1101", "name": "Fundamentos de Administración", "semester": 1, "credits": 3, "component": "Organizaciones" },
+    { "code": "MATE-1204", "name": "Cálculo Diferencial e Integral", "semester": 1, "credits": 3, "component": "Matemáticas" },
+    { "code": "CCOM-1100", "name": "Pensar, comunicar y colaborar", "semester": 1, "credits": 3, "component": "Educación General" },
+    { "code": "DERE-1300", "name": "Constitución y Democracia", "semester": 1, "credits": 3, "component": "Educación General" },
+
+    { "code": "ADMI-1403", "name": "Análisis de Datos con Hojas Cálculo", "semester": 2, "credits": 3, "component": "Analítica y Tecnología", "prerequisites": ["ADMI-1301"] },
+    { "code": "ADMI-2104", "name": "Historia del Desarrollo Empresarial Colombiano", "semester": 2, "credits": 3, "component": "Organizaciones" },
+    { "code": "ADMI-2301", "name": "Fundamentos de Mercadeo", "semester": 2, "credits": 3, "component": "Mercadeo" },
+    { "code": "ECON-2107", "name": "Introducción a la Microeconomía", "semester": 2, "credits": 3, "component": "Economía" },
+    { "code": "MATE-1253", "name": "Álgebra Lineal y Cálculo 3", "semester": 2, "credits": 3, "component": "Matemáticas", "prerequisites": ["MATE-1204"] },
+    { "code": "CBU-01", "name": "CBU 1", "semester": 2, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "ADMI-2604", "name": "Organizaciones", "semester": 3, "credits": 2, "component": "Organizaciones" },
+    { "code": "ADMI-2605", "name": "Proyecto Aplicado Org.", "semester": 3, "credits": 2, "component": "Organizaciones" },
+    { "code": "ADMI-1505", "name": "Comunicación Organizacional", "semester": 3, "credits": 2, "component": "Organizaciones" },
+    { "code": "ADMI-1412", "name": "Contabilidad Financiera", "semester": 3, "credits": 3, "component": "Finanzas" },
+    { "code": "ADMI-1190", "name": "Servicios Ecosistémicos", "semester": 3, "credits": 3, "component": "Sostenibilidad" },
+    { "code": "MATE-1509", "name": "Probabilidad y Estadística", "semester": 3, "credits": 3, "component": "Matemáticas", "prerequisites": ["MATE-1253"] },
+    { "code": "CBU-02", "name": "CBU 2", "semester": 3, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "ADMI-2554", "name": "Modelos Multivariados", "semester": 4, "credits": 2, "component": "Analítica y Tecnología", "prerequisites": ["MATE-1509"] },
+    { "code": "ADMI-2555", "name": "Visualización de Datos", "semester": 4, "credits": 2, "component": "Analítica y Tecnología", "prerequisites": ["ADMI-1301", "ADMI-1403"] },
+    { "code": "ADMI-2501", "name": "Análisis Entorno Colombiano", "semester": 4, "credits": 3, "component": "Estrategia" },
+    { "code": "ADMI-1592", "name": "Taller de Creatividad", "semester": 4, "credits": 2, "component": "Estrategia" },
+    { "code": "ADMI-1203", "name": "Planeación Financiera", "semester": 4, "credits": 3, "component": "Finanzas", "prerequisites": ["ADMI-1412"] },
+    { "code": "ADMI-2302", "name": "Investigación de Mercados", "semester": 4, "credits": 3, "component": "Mercadeo", "prerequisites": ["ADMI-2301", "MATE-1509"] },
+    { "code": "CBU-03", "name": "CBU 3", "semester": 4, "credits": 3, "component": "Educación General", "is_elective": true },
+    { "code": "RLEC", "name": "Requisito Lectura Inglés", "semester": 4, "credits": 0, "component": "Requisitos" },
+
+    { "code": "ADMI-2558", "name": "Principios de Optimización y Simulación", "semester": 5, "credits": 2, "component": "Analítica y Tecnología", "prerequisites": ["ADMI-2554"] },
+    { "code": "ADMI-2559", "name": "Minería de Datos", "semester": 5, "credits": 2, "component": "Analítica y Tecnología", "prerequisites": ["ADMI-2555"] },
+    { "code": "ADMI-3502", "name": "Estrategia", "semester": 5, "credits": 3, "component": "Estrategia", "prerequisites": ["ADMI-2501"] },
+    { "code": "ADMI-3110", "name": "Emprendimiento e Innovación", "semester": 5, "credits": 3, "component": "Estrategia", "prerequisites": ["ADMI-1592"] },
+    { "code": "ADMI-2801", "name": "La Gestión de lo Público", "semester": 5, "credits": 3, "component": "Gestión Pública" },
+    { "code": "CLE-01", "name": "CLE 1", "semester": 5, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "ADMI-1602", "name": "Autoconocimiento y Desarrollo Personal", "semester": 6, "credits": 2, "component": "Organizaciones" },
+    { "code": "ADMI-3701", "name": "Negocios Internacionales", "semester": 6, "credits": 3, "component": "Estrategia" },
+    { "code": "ADMI-2403", "name": "Operaciones y Logística", "semester": 6, "credits": 3, "component": "Operaciones", "prerequisites": ["MATE-1509"] },
+    { "code": "ADMI-2204", "name": "Decisiones de Inversión", "semester": 6, "credits": 3, "component": "Finanzas", "prerequisites": ["ADMI-1203"] },
+    { "code": "ADMI-2106", "name": "Gerencia de la Sostenibilidad", "semester": 6, "credits": 3, "component": "Sostenibilidad" },
+    { "code": "ECON-2211", "name": "Introducción a la Macroeconomía", "semester": 6, "credits": 3, "component": "Economía", "prerequisites": ["ECON-2107"] },
+
+    { "code": "ADMI-3107", "name": "Consultoría", "semester": 7, "credits": 3, "component": "Estrategia", "prerequisites": ["ADMI-3502", "ADMI-2403", "ADMI-2204", "ADMI-2302", "ADMI-2106"] },
+    { "code": "ADMI-3405", "name": "Sistemas de Información Gerencial", "semester": 7, "credits": 3, "component": "Operaciones", "prerequisites": ["ADMI-2403"] },
+    { "code": "BOLSA-01", "name": "Bolsa de Electivas I", "semester": 7, "credits": 4, "component": "Electivas", "is_elective": true },
+    { "code": "DERE-1202", "name": "Fundamentos de Derecho de los Negocios", "semester": 7, "credits": 3, "component": "Derecho" },
+    { "code": "CBU-04", "name": "CBU 4", "semester": 7, "credits": 3, "component": "Educación General", "is_elective": true },
+    { "code": "SEG-LENG", "name": "Requisito Segunda Lengua", "semester": 7, "credits": 0, "component": "Requisitos" },
+
+    { "code": "ADMI-3122", "name": "Juego Gerencial", "semester": 8, "credits": 3, "component": "Estrategia", "prerequisites": ["ADMI-3107"] },
+    { "code": "BOLSA-02", "name": "Bolsa de Electivas II", "semester": 8, "credits": 3, "component": "Electivas", "is_elective": true },
+    { "code": "REQ-INT", "name": "Requisito Internacional", "semester": 8, "credits": 0, "component": "Requisitos" },
+    { "code": "SABER-PRO", "name": "Saber Pro", "semester": 8, "credits": 0, "component": "Requisitos" },
+    { "code": "CBU-05", "name": "CBU 5", "semester": 8, "credits": 3, "component": "Educación General", "is_elective": true },
+    { "code": "CLE-02", "name": "CLE 2", "semester": 8, "credits": 3, "component": "Educación General", "is_elective": true }
+  ]
+}

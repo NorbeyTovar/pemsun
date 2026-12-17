@@ -1,0 +1,86 @@
+{
+  "university": {
+    "snies_code": "1813",
+    "ror_id": "https://ror.org/02mhbdp94",
+    "country_code": "CO",
+    "name": "Universidad de los Andes",
+    "short_name": "Uniandes",
+    "city": "Bogotá D.C.",
+    "sector": "Privada",
+    "website_url": "https://www.uniandes.edu.co"
+  },
+  "program": {
+    "snies_code": "1533",
+    "name": "Derecho",
+    "degree_title": "Abogado(a)",
+    "modality": "Presencial",
+    "campus": "Bogotá D.C.",
+    "semesters": 9,
+    "total_credits": 159,
+    "curriculum_url": "https://derecho.uniandes.edu.co/wp-content/uploads/2026/02/nuevo-plan-de-estudios-derecho.pdf",
+    "tuition_per_semester": 28690000,
+    "tuition_currency": "COP",
+    "tuition_year": 2027,
+    "tuition_notes": "Matrícula completa (>=10 créditos): $28.690.000 COP. Media matrícula (5-9 créditos): 50% ($14.345.000 COP). Cuarto de matrícula (<=4 créditos): 25% ($7.172.500 COP).",
+    "tuition_url": "https://matriculas.uniandes.edu.co/pregrado/valores-pregrado"
+  },
+  "courses": [
+    { "code": "DCHO-1101", "name": "Proyectos 1", "semester": 1, "credits": 3, "component": "Aprendizaje Jurídico Experiencial" },
+    { "code": "DCHO-1201", "name": "Sujeto, Norma y Sistema Jurídico", "semester": 1, "credits": 3, "component": "Primer Momento" },
+    { "code": "DCHO-1202", "name": "Estado, Poder y Justicia", "semester": 1, "credits": 3, "component": "Primer Momento" },
+    { "code": "DCHO-1203", "name": "Culturas Jurídicas", "semester": 1, "credits": 3, "component": "Primer Momento" },
+    { "code": "CCOM-1000", "name": "Pensar, Comunicar y Colaborar", "semester": 1, "credits": 3, "component": "Educación General" },
+
+    { "code": "DCHO-1102", "name": "Proyectos 2", "semester": 2, "credits": 4, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-1101"] },
+    { "code": "DCHO-1204", "name": "Propiedad", "semester": 2, "credits": 3, "component": "Primer Momento", "prerequisites": ["DCHO-1201"] },
+    { "code": "DCHO-1205", "name": "Obligaciones", "semester": 2, "credits": 3, "component": "Primer Momento", "prerequisites": ["DCHO-1201"] },
+    { "code": "DCHO-1209", "name": "Teoría y Gestión del Conflicto", "semester": 2, "credits": 2, "component": "Primer Momento" },
+    { "code": "DCHO-1206", "name": "Constitucional: Derechos y Garantías", "semester": 2, "credits": 3, "component": "Primer Momento", "prerequisites": ["DCHO-1202"] },
+    { "code": "CBU-01", "name": "Ciclo Básico Uniandino (CBU 1)", "semester": 2, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DCHO-1103", "name": "Proyectos 3", "semester": 3, "credits": 4, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-1102"] },
+    { "code": "DCHO-1207", "name": "Negocio Jurídico", "semester": 3, "credits": 3, "component": "Primer Momento", "prerequisites": ["DCHO-1205"] },
+    { "code": "DCHO-1208", "name": "Constitucional: Estructura del Estado y Hacienda Pública", "semester": 3, "credits": 2, "component": "Primer Momento", "prerequisites": ["DCHO-1206"] },
+    { "code": "DCHO-1210", "name": "Derecho Internacional Público", "semester": 3, "credits": 3, "component": "Primer Momento", "prerequisites": ["DCHO-1202"] },
+    { "code": "CBU-02", "name": "Ciclo Básico Uniandino (CBU 2)", "semester": 3, "credits": 3, "component": "Educación General", "is_elective": true },
+    { "code": "CBU-03", "name": "Ciclo Básico Uniandino (CBU 3)", "semester": 3, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DCHO-2101", "name": "Litigios 1", "semester": 4, "credits": 4, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-1103"] },
+    { "code": "DCHO-2201", "name": "Contratos", "semester": 4, "credits": 3, "component": "Segundo Momento", "prerequisites": ["DCHO-1207"] },
+    { "code": "DCHO-2202", "name": "Gestión Pública y Derecho Administrativo", "semester": 4, "credits": 3, "component": "Segundo Momento", "prerequisites": ["DCHO-1208"] },
+    { "code": "DCHO-2203", "name": "Trabajo", "semester": 4, "credits": 3, "component": "Segundo Momento" },
+    { "code": "DCHO-2204", "name": "Poder Punitivo", "semester": 4, "credits": 3, "component": "Segundo Momento", "prerequisites": ["DCHO-1206"] },
+    { "code": "DCHO-2205", "name": "Seguridad Social", "semester": 4, "credits": 2, "component": "Segundo Momento" },
+    { "code": "RLEC", "name": "Requisito de Lectura en Inglés", "semester": 4, "credits": 0, "component": "Educación General" },
+
+    { "code": "DCHO-2102", "name": "Litigios 2", "semester": 5, "credits": 4, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-2101"] },
+    { "code": "DCHO-2206", "name": "Familias", "semester": 5, "credits": 3, "component": "Segundo Momento" },
+    { "code": "DCHO-2207", "name": "Teoría del Delito", "semester": 5, "credits": 3, "component": "Segundo Momento", "prerequisites": ["DCHO-2204"] },
+    { "code": "DCHO-2208", "name": "Responsabilidad y Daños", "semester": 5, "credits": 3, "component": "Segundo Momento", "prerequisites": ["DCHO-1205"] },
+    { "code": "DCHO-2209", "name": "Teoría Jurídica", "semester": 5, "credits": 3, "component": "Segundo Momento" },
+    { "code": "DCHO-2210", "name": "Política Social", "semester": 5, "credits": 2, "component": "Segundo Momento" },
+
+    { "code": "DCHO-3101", "name": "Clínicas 1", "semester": 6, "credits": 6, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-2102"] },
+    { "code": "DCHO-3201", "name": "Delitos", "semester": 6, "credits": 3, "component": "Tercer Momento", "prerequisites": ["DCHO-2207"] },
+    { "code": "DCHO-3202", "name": "Derecho y Economía Política Global", "semester": 6, "credits": 3, "component": "Tercer Momento" },
+    { "code": "CLE-01", "name": "Curso de Libre Elección (CLE 1)", "semester": 6, "credits": 3, "component": "Educación General", "is_elective": true },
+    { "code": "CLE-02", "name": "Curso de Libre Elección (CLE 2)", "semester": 6, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DCHO-3102", "name": "Clínicas 2", "semester": 7, "credits": 6, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-3101"] },
+    { "code": "DCHO-3203", "name": "Contratos Estatales", "semester": 7, "credits": 3, "component": "Tercer Momento", "prerequisites": ["DCHO-2201", "DCHO-2202"] },
+    { "code": "DCHO-3204", "name": "Sociedades", "semester": 7, "credits": 3, "component": "Tercer Momento", "prerequisites": ["DCHO-1207"] },
+    { "code": "DCHO-3205", "name": "Tributación", "semester": 7, "credits": 3, "component": "Tercer Momento" },
+    { "code": "CBU-04", "name": "Ciclo Básico Uniandino (CBU 4)", "semester": 7, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DCHO-3103", "name": "Clínicas 3", "semester": 8, "credits": 6, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-3102"] },
+    { "code": "DCHO-3206", "name": "Empresa, Consumo y Comercio Electrónico", "semester": 8, "credits": 3, "component": "Tercer Momento", "prerequisites": ["DCHO-3204"] },
+    { "code": "DCHO-3207", "name": "Justicia Ambiental", "semester": 8, "credits": 2, "component": "Tercer Momento" },
+    { "code": "DCHO-3208", "name": "Derecho y Tecnología", "semester": 8, "credits": 2, "component": "Tercer Momento" },
+    { "code": "DCHO-3209", "name": "Pluralismo Jurídico y Derecho Global", "semester": 8, "credits": 2, "component": "Tercer Momento" },
+    { "code": "CBU-05", "name": "Ciclo Básico Uniandino (CBU 5)", "semester": 8, "credits": 3, "component": "Educación General", "is_elective": true },
+
+    { "code": "DCHO-3104", "name": "Clínicas 4", "semester": 9, "credits": 6, "component": "Aprendizaje Jurídico Experiencial", "prerequisites": ["DCHO-3103"] },
+    { "code": "BOLSA-FLEX", "name": "Bolsa de Créditos Flexibles (Opción de Grado / Facultativas)", "semester": 9, "credits": 12, "component": "Tercer Momento", "is_elective": true },
+    { "code": "SABER-PRO", "name": "Saber Pro + Dominio de Lengua Extranjera", "semester": 9, "credits": 0, "component": "Educación General" }
+  ]
+}

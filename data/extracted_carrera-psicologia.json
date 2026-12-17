@@ -1,0 +1,391 @@
+{
+  "university": {
+    "snies_code": "1701",
+    "ror_id": "https://ror.org/03etyjw28",
+    "country_code": "CO",
+    "name": "Pontificia Universidad Javeriana",
+    "short_name": "PUJ",
+    "city": "Bogotá D.C.",
+    "sector": "Privada",
+    "website_url": "https://www.javeriana.edu.co"
+  },
+  "program": {
+    "snies_code": "950",
+    "name": "Psicologia",
+    "modality": "Presencial",
+    "campus": "Bogotá D.C.",
+    "semesters": 8,
+    "total_credits": 144,
+    "curriculum_url": "https://www.javeriana.edu.co/carrera-psicologia"
+  },
+  "courses": [
+    {
+      "code": "PUJ-101",
+      "name": "Historia y epistemología de las psicologías",
+      "semester": 1,
+      "credits": 4,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-102",
+      "name": "Procesos psicobiológicos",
+      "semester": 1,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-103",
+      "name": "Fundamentos de investigación en psicología",
+      "semester": 1,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-104",
+      "name": "Complemetaria I",
+      "semester": 1,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-105",
+      "name": "Complemetaria II",
+      "semester": 1,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-106",
+      "name": "Ecología humana",
+      "semester": 1,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-201",
+      "name": "Teorías y modelos psicológicos I",
+      "semester": 2,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-202",
+      "name": "Neuropsicología",
+      "semester": 2,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-203",
+      "name": "Psicología social y comunitaria I",
+      "semester": 2,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-204",
+      "name": "Observación y entrevista",
+      "semester": 2,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-205",
+      "name": "Complementaria III",
+      "semester": 2,
+      "credits": 2,
+      "component": "Electiva / Complementaria",
+      "is_elective": true
+    },
+    {
+      "code": "PUJ-206",
+      "name": "Constitución política",
+      "semester": 2,
+      "credits": 2,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-207",
+      "name": "Curso de filosofía",
+      "semester": 2,
+      "credits": 2,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-301",
+      "name": "Teorías y modelos psicológicos II",
+      "semester": 3,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-302",
+      "name": "Procesos psicológicos I",
+      "semester": 3,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-303",
+      "name": "Psicología del trabajo y las organizaciones I",
+      "semester": 3,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-304",
+      "name": "Psicología social y comunitaria II",
+      "semester": 3,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-305",
+      "name": "Medición y pruebas psicológicas",
+      "semester": 3,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-306",
+      "name": "Complementaria IV",
+      "semester": 3,
+      "credits": 2,
+      "component": "Electiva / Complementaria",
+      "is_elective": true
+    },
+    {
+      "code": "PUJ-307",
+      "name": "Subjetividades contemporáneas",
+      "semester": 3,
+      "credits": 2,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-401",
+      "name": "Teorías del desarrollo I",
+      "semester": 4,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-402",
+      "name": "Introducción clínica y salud",
+      "semester": 4,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-403",
+      "name": "Psicología jurídica I",
+      "semester": 4,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-404",
+      "name": "Psicología del trabajo y las organizaciones II",
+      "semester": 4,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-405",
+      "name": "Investigación cuantitativa en psicología",
+      "semester": 4,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-406",
+      "name": "Complementaria V",
+      "semester": 4,
+      "credits": 3,
+      "component": "Electiva / Complementaria",
+      "is_elective": true
+    },
+    {
+      "code": "PUJ-407",
+      "name": "Teología I",
+      "semester": 4,
+      "credits": 2,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-501",
+      "name": "Teorías del desarrollo II",
+      "semester": 5,
+      "credits": 4,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-502",
+      "name": "Procesos psicológicos II",
+      "semester": 5,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-503",
+      "name": "Debates actuales en psicopatología",
+      "semester": 5,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-504",
+      "name": "Psicología de la educación I",
+      "semester": 5,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-505",
+      "name": "Psicología jurídica II",
+      "semester": 5,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-506",
+      "name": "Investigación cualitativa en psicología",
+      "semester": 5,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-601",
+      "name": "Habilidades clínicas",
+      "semester": 6,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-602",
+      "name": "Neuropsicología clínica",
+      "semester": 6,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-603",
+      "name": "Psicología de la educación II",
+      "semester": 6,
+      "credits": 3,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-604",
+      "name": "Electiva I",
+      "semester": 6,
+      "credits": 3,
+      "component": "Electiva / Complementaria",
+      "is_elective": true
+    },
+    {
+      "code": "PUJ-605",
+      "name": "Electiva II",
+      "semester": 6,
+      "credits": 2,
+      "component": "Electiva / Complementaria",
+      "is_elective": true
+    },
+    {
+      "code": "PUJ-606",
+      "name": "Teología II",
+      "semester": 6,
+      "credits": 2,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-607",
+      "name": "Filosofía II",
+      "semester": 6,
+      "credits": 2,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-701",
+      "name": "Trabajo de grado I",
+      "semester": 7,
+      "credits": 5,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-702",
+      "name": "Ética y deontología en psicología",
+      "semester": 7,
+      "credits": 5,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-703",
+      "name": "Intervención en psicología clínica y de la salud",
+      "semester": 7,
+      "credits": 4,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-704",
+      "name": "Bienestar psicológico y subjetivo",
+      "semester": 7,
+      "credits": 4,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-801",
+      "name": "Trabajo de grado II",
+      "semester": 8,
+      "credits": 7,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    },
+    {
+      "code": "PUJ-802",
+      "name": "Intervención en campos aplicados II",
+      "semester": 8,
+      "credits": 6,
+      "component": "Núcleo / Formación",
+      "is_elective": false
+    }
+  ]
+}

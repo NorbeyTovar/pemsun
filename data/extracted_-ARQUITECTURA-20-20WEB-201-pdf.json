@@ -1,0 +1,526 @@
+{
+  "university": {
+    "snies_code": "EXT-USANTOTOMASE",
+    "country_code": "CO",
+    "name": "usantotomas.edu.co",
+    "short_name": "usantotomas",
+    "city": "Por definir",
+    "sector": "Privada",
+    "website_url": "https://usantotomas.edu.co"
+  },
+  "program": {
+    "snies_code": "106757",
+    "name": "Arquitectura",
+    "modality": "Presencial",
+    "campus": "Por definir",
+    "semesters": 10,
+    "total_credits": 165,
+    "curriculum_url": "https://usantotomas.edu.co/hubfs/ARQUITECTURA%20-%20WEB%201.pdf?hsLang=en"
+  },
+  "courses": [
+    {
+      "code": "CRS-1",
+      "name": "Fundamentos del proyecto I",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-2",
+      "name": "Geometría plana y del espacio",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-3",
+      "name": "Teoría e historia I: fundamentos de la arquitectura, el arte y el diseño",
+      "semester": 1,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-4",
+      "name": "Expresión I",
+      "semester": 1,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-5",
+      "name": "Geometría descriptiva I",
+      "semester": 1,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-6",
+      "name": "Lengua extranjera I",
+      "semester": 1,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-7",
+      "name": "Filosofía institucional",
+      "semester": 1,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-8",
+      "name": "Proyecto I: arquitectura y lenguaje",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-9",
+      "name": "Construcción I",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-10",
+      "name": "Urbano I: sociedad, ciudad y territorio",
+      "semester": 3,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-11",
+      "name": "Teoría e historia III: arquitectura y lenguaje (PMT)",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-12",
+      "name": "Expresión III",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-13",
+      "name": "Lengua extranjera III (virtual)",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-14",
+      "name": "Optativa I (PMT)",
+      "semester": 3,
+      "credits": 2,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-15",
+      "name": "Proyecto III: proyecto urbano",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-16",
+      "name": "Construcción III",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-17",
+      "name": "Estructuras II",
+      "semester": 5,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-18",
+      "name": "Urbano III: teorías y técnicas del urbanismo",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-19",
+      "name": "Teoría e historia V: la condición urbana, crítica y utopía (PMT)",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-20",
+      "name": "Expresión V (virtual)",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-21",
+      "name": "Lengua extranjera V (virtual)",
+      "semester": 5,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-22",
+      "name": "Proyecto V: lo tectónico y estereotómico",
+      "semester": 7,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-23",
+      "name": "Construcción V",
+      "semester": 7,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-24",
+      "name": "Estructuras IV",
+      "semester": 7,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-25",
+      "name": "Urbano V",
+      "semester": 7,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-26",
+      "name": "Teoría e historia VII (PMT)",
+      "semester": 7,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-27",
+      "name": "Optativa III",
+      "semester": 7,
+      "credits": 2,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-28",
+      "name": "Cultura teológica y hecho religioso (virtual)",
+      "semester": 7,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-29",
+      "name": "Proyecto de grado I",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-30",
+      "name": "Administración y legislación 2 (PMT)",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-31",
+      "name": "Énfasis II",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-32",
+      "name": "Optativa V",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-33",
+      "name": "Ética y formación ciudadana",
+      "semester": 9,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-34",
+      "name": "Fundamentos del proyecto II",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-35",
+      "name": "Fundamentación técnica",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-36",
+      "name": "Teoría e historia II: fundamentos de la arquitectura, el arte y el diseño",
+      "semester": 2,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-37",
+      "name": "Expresión II",
+      "semester": 2,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-38",
+      "name": "Geometría descriptiva II",
+      "semester": 2,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-39",
+      "name": "Lengua extranjera II",
+      "semester": 2,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-40",
+      "name": "Comunicación oral y escrita",
+      "semester": 2,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-41",
+      "name": "Proyecto II: sistemas y organizaciones espaciales",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-42",
+      "name": "Construcción II",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-43",
+      "name": "Estructuras I",
+      "semester": 4,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-44",
+      "name": "Urbano II: sistemas y organizaciones espaciales, urbanas y territoriales",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-45",
+      "name": "Teoría e historia IV: sistemas y organizaciones espaciales (PMT)",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-46",
+      "name": "Expresión IV (PMT)",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-47",
+      "name": "Lengua Extranjera IV (virtual)",
+      "semester": 4,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-48",
+      "name": "Proyecto IV: el habitar",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-49",
+      "name": "Construcción IV",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-50",
+      "name": "Estructuras III",
+      "semester": 6,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-51",
+      "name": "Urbano IV",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-52",
+      "name": "Teoría e historia VI: habitar y complejidad (PMT)",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-53",
+      "name": "Persona Humana, sociedad y conocimiento (virtual)",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-54",
+      "name": "Optativa II espacio disciplinar inglés (virtual)",
+      "semester": 6,
+      "credits": 2,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-55",
+      "name": "Proyecto VI: experimental (virtual)",
+      "semester": 8,
+      "credits": 4,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-56",
+      "name": "Práctica profesional",
+      "semester": 8,
+      "credits": 4,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-57",
+      "name": "Seminario de investigación (PMT)",
+      "semester": 8,
+      "credits": 4,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-58",
+      "name": "Énfasis I (virtual)",
+      "semester": 8,
+      "credits": 3,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-59",
+      "name": "Optativa IV",
+      "semester": 8,
+      "credits": 3,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-60",
+      "name": "Proyecto de grado II",
+      "semester": 10,
+      "credits": 4,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-61",
+      "name": "Administración y legislación 2 (PMT)",
+      "semester": 10,
+      "credits": 3,
+      "component": "General",
+      "is_elective": false
+    },
+    {
+      "code": "CRS-62",
+      "name": "Énfasis III",
+      "semester": 10,
+      "credits": 3,
+      "component": "General",
+      "is_elective": true
+    },
+    {
+      "code": "CRS-63",
+      "name": "Optativa VI Cúmplelos y ve más allá de tus límites",
+      "semester": 10,
+      "credits": 3,
+      "component": "General",
+      "is_elective": true
+    }
+  ]
+}
